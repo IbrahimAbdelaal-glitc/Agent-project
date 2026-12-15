@@ -1,0 +1,266 @@
+{
+  "run_at": "2026-12-15T21:41:05",
+  "python": "3.13.7",
+  "machine": "Windows-11-10.0.26300-SP0",
+  "processor": "Intel64 Family 6 Model 186 Stepping 2, GenuineIntel",
+  "rss_mb_before_load": 200.3,
+  "first_call_seconds_incl_load": 8.98,
+  "rss_mb_after_load": 1762.9,
+  "status": {
+    "engine": "transformer_v2",
+    "model_version": "sentiment_v2_xlmr_20261203",
+    "state": "loaded",
+    "load_seconds": 8.1,
+    "checksums_verified": true,
+    "fallback_reason": null,
+    "neutral_supported": true
+  },
+  "real_comments": [
+    {
+      "comment_id": 1,
+      "platform": "Facebook",
+      "text": "loved it",
+      "label": "positive",
+      "language": "en",
+      "confidence": 0.9236,
+      "uncertain": false,
+      "probabilities": {
+        "negative": 0.0272,
+        "neutral": 0.0493,
+        "positive": 0.9236
+      }
+    },
+    {
+      "comment_id": 2,
+      "platform": "Facebook",
+      "text": "nice",
+      "label": "positive",
+      "language": "en",
+      "confidence": 0.934,
+      "uncertain": false,
+      "probabilities": {
+        "negative": 0.0216,
+        "neutral": 0.0444,
+        "positive": 0.934
+      }
+    },
+    {
+      "comment_id": 3,
+      "platform": "Facebook",
+      "text": "good",
+      "label": "positive",
+      "language": "en",
+      "confidence": 0.9257,
+      "uncertain": false,
+      "probabilities": {
+        "negative": 0.0193,
+        "neutral": 0.055,
+        "positive": 0.9257
+      }
+    },
+    {
+      "comment_id": 4,
+      "platform": "Facebook",
+      "text": "bad",
+      "label": "negative",
+      "language": "en",
+      "confidence": 0.6915,
+      "uncertain": false,
+      "probabilities": {
+        "negative": 0.6915,
+        "neutral": 0.041,
+        "positive": 0.2675
+      }
+    },
+    {
+      "comment_id": 5,
+      "platform": "Facebook",
+      "text": "hate it",
+      "label": "negative",
+      "language": "en",
+      "confidence": 0.7417,
+      "uncertain": false,
+      "probabilities": {
+        "negative": 0.7417,
+        "neutral": 0.0261,
+        "positive": 0.2322
+      }
+    },
+    {
+      "comment_id": 6,
+      "platform": "Facebook",
+      "text": "فكرة ممتازة، بالتوفيق",
+      "label": "positive",
+      "language": "ar",
+      "confidence": 0.8612,
+      "uncertain": false,
+      "probabilities": {
+        "negative": 0.0363,
+        "neutral": 0.1025,
+        "positive": 0.8612
+      }
+    },
+    {
+      "comment_id": 7,
+      "platform": "Facebook",
+      "text": "متاح امتى؟",
+      "label": "negative",
+      "language": "ar",
+      "confidence": 0.4585,
+      "uncertain": true,
+      "probabilities": {
+        "negative": 0.4585,
+        "neutral": 0.4231,
+        "positive": 0.1184
+      }
+    },
+    {
+      "comment_id": 8,
+      "platform": "Facebook",
+      "text": "الخدمة بطيئة جداً ومش واضحة",
+      "label": "negative",
+      "language": "ar",
+      "confidence": 0.9275,
+      "uncertain": false,
+      "probabilities": {
+        "negative": 0.9275,
+        "neutral": 0.0191,
+        "positive": 0.0535
+      }
+    },
+    {
+      "comment_id": 9,
+      "platform": "Facebook",
+      "text": "How much does it cost?",
+      "label": "negative",
+      "language": "en",
+      "confidence": 0.898,
+      "uncertain": false,
+      "probabilities": {
+        "negative": 0.898,
+        "neutral": 0.0473,
+        "positive": 0.0547
+      }
+    },
+    {
+      "comment_id": 10,
+      "platform": "Instagram",
+      "text": "ودي",
+      "label": "negative",
+      "language": "ar",
+      "confidence": 0.7767,
+      "uncertain": false,
+      "probabilities": {
+        "negative": 0.7767,
+        "neutral": 0.0628,
+        "positive": 0.1605
+      }
+    },
+    {
+      "comment_id": 11,
+      "platform": "Instagram",
+      "text": "؟؟",
+      "label": "neutral",
+      "language": "ar",
+      "confidence": 0.5126,
+      "uncertain": false,
+      "probabilities": {
+        "negative": 0.3021,
+        "neutral": 0.5126,
+        "positive": 0.1853
+      }
+    },
+    {
+      "comment_id": 12,
+      "platform": "Instagram",
+      "text": "بكام",
+      "label": "negative",
+      "language": "ar",
+      "confidence": 0.5596,
+      "uncertain": false,
+      "probabilities": {
+        "negative": 0.5596,
+        "neutral": 0.1816,
+        "positive": 0.2588
+      }
+    },
+    {
+      "comment_id": 13,
+      "platform": "Instagram",
+      "text": "امتي؟",
+      "label": "neutral",
+      "language": "ar",
+      "confidence": 0.5005,
+      "uncertain": false,
+      "probabilities": {
+        "negative": 0.3566,
+        "neutral": 0.5005,
+        "positive": 0.1429
+      }
+    },
+    {
+      "comment_id": 14,
+      "platform": "Instagram",
+      "text": "وحش",
+      "label": "negative",
+      "language": "ar",
+      "confidence": 0.5235,
+      "uncertain": false,
+      "probabilities": {
+        "negative": 0.5235,
+        "neutral": 0.185,
+        "positive": 0.2915
+      }
+    },
+    {
+      "comment_id": 15,
+      "platform": "Instagram",
+      "text": "جامد",
+      "label": "positive",
+      "language": "ar",
+      "confidence": 0.5639,
+      "uncertain": false,
+      "probabilities": {
+        "negative": 0.1202,
+        "neutral": 0.3159,
+        "positive": 0.5639
+      }
+    },
+    {
+      "comment_id": 16,
+      "platform": "Instagram",
+      "text": "nice",
+      "label": "positive",
+      "language": "en",
+      "confidence": 0.934,
+      "uncertain": false,
+      "probabilities": {
+        "negative": 0.0216,
+        "neutral": 0.0444,
+        "positive": 0.934
+      }
+    }
+  ],
+  "real_summary": {
+    "total": 16,
+    "analyzed": 15,
+    "uncertain": 1,
+    "distribution": {
+      "negative": 7,
+      "neutral": 2,
+      "positive": 6
+    },
+    "language_distribution": {
+      "en": 7,
+      "ar": 9
+    }
+  },
+  "warm_latency_ms_single": {
+    "n": 32,
+    "median": 20.6,
+    "p95": 26.3,
+    "max": 27.6
+  },
+  "warm_batch_32_ms_total": 255.6,
+  "rss_mb_after_inference": 1783.6
+}

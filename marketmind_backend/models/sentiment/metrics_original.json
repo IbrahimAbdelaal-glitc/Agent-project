@@ -1,0 +1,110 @@
+{
+  "model": "SentimentNN (GloVe-100 mean vector + 2-layer MLP), reproduced from nlp_project.ipynb",
+  "task": "binary sentiment (positive / negative); no neutral class",
+  "dataset": {
+    "file": "IMDB_Dataset.csv",
+    "rows": 50000,
+    "label_counts": {
+      "positive": 25000,
+      "negative": 25000
+    },
+    "duplicate_reviews": 418,
+    "train_rows": 40000,
+    "test_rows": 10000,
+    "test_rows_also_in_train": 140
+  },
+  "profile": "original",
+  "config": {
+    "test_size": 0.2,
+    "split_random_state": 42,
+    "epochs": 10,
+    "learning_rate": 0.001,
+    "batch": "full-batch (all 40,000 training rows per step)",
+    "threshold": 0.5,
+    "embeddings": "glove-wiki-gigaword-100 (mean of word vectors)",
+    "torch_seed": 42
+  },
+  "training_loss_per_epoch": [
+    0.704553,
+    0.70135,
+    0.69861,
+    0.696299,
+    0.694374,
+    0.692788,
+    0.69148,
+    0.690398,
+    0.689477,
+    0.688655
+  ],
+  "model_selection": null,
+  "test_metrics": {
+    "accuracy": 0.6581,
+    "per_class": {
+      "negative": {
+        "precision": 0.648,
+        "recall": 0.6803,
+        "f1": 0.6638,
+        "support": 4961
+      },
+      "positive": {
+        "precision": 0.669,
+        "recall": 0.6362,
+        "f1": 0.6522,
+        "support": 5039
+      }
+    },
+    "macro_f1": 0.658,
+    "confusion_matrix": {
+      "labels": [
+        "negative",
+        "positive"
+      ],
+      "rows_true_cols_predicted": [
+        [
+          3375,
+          1586
+        ],
+        [
+          1833,
+          3206
+        ]
+      ]
+    }
+  },
+  "test_metrics_without_cross_split_duplicates": {
+    "accuracy": 0.659,
+    "per_class": {
+      "negative": {
+        "precision": 0.6459,
+        "recall": 0.6818,
+        "f1": 0.6634,
+        "support": 4859
+      },
+      "positive": {
+        "precision": 0.6732,
+        "recall": 0.6369,
+        "f1": 0.6545,
+        "support": 5001
+      }
+    },
+    "macro_f1": 0.659,
+    "confusion_matrix": {
+      "labels": [
+        "negative",
+        "positive"
+      ],
+      "rows_true_cols_predicted": [
+        [
+          3313,
+          1546
+        ],
+        [
+          1816,
+          3185
+        ]
+      ]
+    }
+  },
+  "notebook_reported_accuracy": 0.6796,
+  "trained_at": "2026-12-03T17:29:35+00:00"
+}

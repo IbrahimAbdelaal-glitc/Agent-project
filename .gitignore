@@ -1,0 +1,25 @@
+# Secrets and local data: never commit
+.env
+**/.env
+*.env.bak
+marketmind_backend/data/*
+!marketmind_backend/data/.gitkeep
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+# Large model files (shared separately)
+*.safetensors
+marketmind_backend/models/sentiment_v2/
+marketmind_backend/models/glove-wiki-gigaword-100.kv*
+# Flutter build output
+AURENZA/build/
+AURENZA/.dart_tool/
+**/ephemeral/
+*.zip
+# OS / IDE
+.DS_Store
+Thumbs.db
+.idea/
+*.iml

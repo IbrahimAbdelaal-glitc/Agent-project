@@ -1,0 +1,35 @@
+﻿00:00 +0: loading C:/Users/ibrah/OneDrive/Desktop/AURENZA/AURENZA/test/api_client_test.dart
+00:00 +0: C:/Users/ibrah/OneDrive/Desktop/AURENZA/AURENZA/test/api_client_test.dart: GET completes and returns the envelope data
+00:00 +1: C:/Users/ibrah/OneDrive/Desktop/AURENZA/AURENZA/test/api_client_test.dart: GET completes and returns the envelope data
+00:00 +2: C:/Users/ibrah/OneDrive/Desktop/AURENZA/AURENZA/test/api_client_test.dart: GET completes and returns the envelope data
+00:00 +3: C:/Users/ibrah/OneDrive/Desktop/AURENZA/AURENZA/test/api_client_test.dart: GET completes and returns the envelope data
+00:00 +4: C:/Users/ibrah/OneDrive/Desktop/AURENZA/AURENZA/test/api_client_test.dart: GET completes and returns the envelope data
+[api 01:14:25.041] #1 sending
+[api 01:14:25.059] #1 reply 200 52 bytes null
+[api 01:14:25.061] #1 done
+00:00 +5: C:/Users/ibrah/OneDrive/Desktop/AURENZA/AURENZA/test/api_models_test.dart: Recommendation parses with evidence
+00:00 +6: C:/Users/ibrah/OneDrive/Desktop/AURENZA/AURENZA/test/api_client_test.dart: identical concurrent GETs share one request and both complete
+[api 01:14:25.073] #2 sending
+00:00 +7: C:/Users/ibrah/OneDrive/Desktop/AURENZA/AURENZA/test/api_client_test.dart: identical concurrent GETs share one request and both complete
+[api 01:14:25.096] #2 reply 200 44 bytes null
+[api 01:14:25.098] #2 done
+[api 01:14:25.098] #3 sending
+[api 01:14:25.120] #3 reply 200 44 bytes null
+[api 01:14:25.121] #3 done
+00:00 +8: C:/Users/ibrah/OneDrive/Desktop/AURENZA/AURENZA/test/api_client_test.dart: backend error envelope becomes an ApiException
+[api 01:14:25.124] #4 sending
+[api 01:14:25.127] #4 reply 404 89 bytes null
+00:00 +9: C:/Users/ibrah/OneDrive/Desktop/AURENZA/AURENZA/test/widget_test.dart: AURENZA app opens
+[api 01:14:25.769] #1 sending
+[api 01:14:25.889] #2 sending
+[api 01:14:25.932] #3 sending
+[api 01:14:25.934] #4 sending
+[api 01:14:25.989] #5 sending
+[api 01:14:26.344] #6 sending
+[api 01:14:26.416] #1 reply 400 0 bytes /api/dashboard/summary
+[api 01:14:26.418] #2 reply 400 0 bytes /api/campaigns/
+[api 01:14:26.418] #3 reply 400 0 bytes /api/posts/
+[api 01:14:26.419] #4 reply 400 0 bytes /api/health
+[api 01:14:26.419] #5 reply 400 0 bytes /api/auth/config
+[api 01:14:26.419] #6 reply 400 0 bytes /api/connections/
+00:01 +10: All tests passed!

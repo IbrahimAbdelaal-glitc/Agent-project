@@ -1,0 +1,73 @@
+{
+  "args": {
+    "data": "data/sentiment_v2/all_clean.parquet",
+    "candidate": "xlm-roberta-base",
+    "base": "models/base/xlm-roberta-base",
+    "out": "models/sentiment_v2_xlmr_20261203",
+    "freeze_embeddings": "no",
+    "save_fp16": true,
+    "per_lang_label": 4000,
+    "hard_share": 0.25,
+    "per_source_cap": 3000,
+    "selection_per_cell": 500,
+    "expect_subset_sha": "d38d54571f5c433cdb2811bfe0e4c57ef0840085f629eae5053c991d5a0838c7",
+    "expect_val_sha": "321e864c5ba5d2e205938bc67693a547defce3fe83ad3f3d505251ba3bada968",
+    "expect_test_sha": "7bd3a8333772a9010720a884ec06bb12ce63aea4673a0db1ae2efa9ed1d32752",
+    "epochs": 3.0,
+    "batch": 32,
+    "lr": 2e-05,
+    "warmup": 0.06,
+    "weight_decay": 0.01,
+    "max_len": 128,
+    "eval_every": 150,
+    "patience": 4,
+    "min_class_support": 100,
+    "threads": 0,
+    "seed": 42
+  },
+  "device": "cuda",
+  "gpu": "Tesla T4",
+  "mixed_precision_fp16": true,
+  "frozen_word_embeddings": false,
+  "versions": {
+    "python": "3.13.16",
+    "torch": "2.14.1+cu130",
+    "transformers": "5.24.0",
+    "pandas": "3.0.5"
+  },
+  "base_candidate": {
+    "name": "xlm-roberta-base",
+    "repo": "FacebookAI/xlm-roberta-base",
+    "revision": "e73636d4f797dec63c3081bb6ed5c7b0bb3f2089",
+    "license": "MIT (model card metadata 'license: mit' and HF tag license:mit at the pinned revision)",
+    "verified_sha256": {
+      "config.json": "d66ed8cd4f2a93b358c245e50736fa389ed4f35c0bae7aad0b32abb20c62b579",
+      "sentencepiece.bpe.model": "cfc8146abe2a0488e9e2a0c56de7952f7c11ab059eca145a0a727afce0db2865",
+      "tokenizer.json": "a898ea75433890f6610f4e470b8ebeb0c21dce5c8dd61f892eb09eb5919d2e2c",
+      "tokenizer_config.json": "994f46754c5bf4014f1aa92d34b1374319c3a6b3f702105cd5b742beaecd18ce",
+      "model.safetensors": "6fd4797bc397c3b8b55d6bb5740366b57e6a3ce91c04c77f22aafc0c128e6feb"
+    }
+  },
+  "label_mapping": {
+    "0": "negative",
+    "1": "neutral",
+    "2": "positive"
+  },
+  "data_fingerprints_sha256": {
+    "training_subset": "d38d54571f5c433cdb2811bfe0e4c57ef0840085f629eae5053c991d5a0838c7",
+    "validation": "321e864c5ba5d2e205938bc67693a547defce3fe83ad3f3d505251ba3bada968",
+    "test": "7bd3a8333772a9010720a884ec06bb12ce63aea4673a0db1ae2efa9ed1d32752",
+    "selection_holdout": "fde4523f7f02e99912f985dcfc38f6bdb4f61fc383baf03d85c72949d6277291"
+  },
+  "data_checks": {
+    "training_rows_all_from_train_split": true,
+    "training_rows_in_validation_or_test": 0,
+    "hard_neutral_rows": 0,
+    "selection_rows_in_training": 0,
+    "selection_rows_in_validation_or_test": 0
+  },
+  "checkpoint_strategy": "evaluate every 150 steps and at the end; keep only the best checkpoint by selection-holdout macro-F1 (3 classes); early stop after 4 evaluations without improvement",
+  "selection_metric": "macro-F1 on the selection holdout (from the train split, disjoint from training rows)",
+  "calibration_data": "selection holdout only (temperature + low-confidence threshold)",
+  "evaluation_data": "full validation and full test splits, natural distributions, after training"
+}

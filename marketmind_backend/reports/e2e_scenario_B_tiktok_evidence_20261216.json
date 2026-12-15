@@ -1,0 +1,142 @@
+{
+  "scenario": "B-TikTok: real TikTok sandbox app, private photo posts",
+  "recorded_at": "2026-12-16T00:55+02:00",
+  "environment": "User's Windows PC, backend + Flutter, TikTok for Developers sandbox 'MarketMind Sandbox' (unaudited)",
+  "connection": {
+    "platform": "tiktok",
+    "status": "connected",
+    "account_name": "marketmind.ai0",
+    "scopes_json": "[\"user.info.basic\", \"video.list\", \"video.publish\"]",
+    "token_expires_at": "2027-06-13T22:31:41+00:00",
+    "connected_at": "2026-12-15 22:31:42"
+  },
+  "posts": [
+    {
+      "id": 14,
+      "platform": "TikTok",
+      "status": "Published",
+      "approval_status": "Approved",
+      "platform_post_id": "publish:p_pub_url~v2.7719663938463680533",
+      "permalink": null,
+      "media_url": "https://ibrahimabdelaal-glitc.github.io/marketmind/media/marketmind-demo-1.jpg",
+      "published_at": "2026-12-15 22:41:16"
+    },
+    {
+      "id": 15,
+      "platform": "TikTok",
+      "status": "Published",
+      "approval_status": "Approved",
+      "platform_post_id": "publish:p_pub_url~v2.7719664334137526324",
+      "permalink": null,
+      "media_url": "https://ibrahimabdelaal-glitc.github.io/marketmind/media/marketmind-demo-1.jpg",
+      "published_at": "2026-12-15 22:41:39"
+    }
+  ],
+  "publish_attempts": [
+    {
+      "id": 4,
+      "post_id": 14,
+      "status": "failed",
+      "error": "TikTok: TikTok only lets unaudited apps post to PRIVATE accounts. In the TikTok app: Profile → Settings and privacy → Privacy → turn on 'Private account', then try again.",
+      "created_at": "2026-12-15 22:36:36",
+      "finished_at": "2026-12-15 22:36:38"
+    },
+    {
+      "id": 5,
+      "post_id": 15,
+      "status": "failed",
+      "error": "TikTok: TikTok only lets unaudited apps post to PRIVATE accounts. In the TikTok app: Profile → Settings and privacy → Privacy → turn on 'Private account', then try again.",
+      "created_at": "2026-12-15 22:36:51",
+      "finished_at": "2026-12-15 22:36:53"
+    },
+    {
+      "id": 6,
+      "post_id": 14,
+      "status": "succeeded",
+      "error": null,
+      "created_at": "2026-12-15 22:41:09",
+      "finished_at": "2026-12-15 22:41:16"
+    },
+    {
+      "id": 7,
+      "post_id": 15,
+      "status": "succeeded",
+      "error": null,
+      "created_at": "2026-12-15 22:41:32",
+      "finished_at": "2026-12-15 22:41:39"
+    }
+  ],
+  "sync": {
+    "results": [
+      {
+        "post_id": 14,
+        "platform": "TikTok",
+        "platform_post_id": "publish:p_pub_url~v2.7719663938463680533",
+        "provenance": "REAL_PLATFORM_API",
+        "unavailable": {
+          "post": {
+            "kind": "unsupported",
+            "message": "This TikTok post is private (SELF_ONLY), so TikTok gives no public post id and its API does not return it. Its data is unavailable until it is public.",
+            "status": null,
+            "retry_after": null,
+            "platform_code": null
+          },
+          "comments": {
+            "kind": "unsupported",
+            "message": "TikTok: reading comments is not available through the official API with the access this app has.",
+            "status": null,
+            "retry_after": null,
+            "platform_code": null
+          }
+        },
+        "metrics_note": "This TikTok post is private (SELF_ONLY), so TikTok gives no public post id and its API does not return it. Its data is unavailable until it is public.",
+        "unavailable_metrics": [
+          "likes",
+          "comments",
+          "shares",
+          "reach",
+          "impressions",
+          "clicks",
+          "conversions"
+        ]
+      },
+      {
+        "post_id": 15,
+        "platform": "TikTok",
+        "platform_post_id": "publish:p_pub_url~v2.7719664334137526324",
+        "provenance": "REAL_PLATFORM_API",
+        "unavailable": {
+          "post": {
+            "kind": "unsupported",
+            "message": "This TikTok post is private (SELF_ONLY), so TikTok gives no public post id and its API does not return it. Its data is unavailable until it is public.",
+            "status": null,
+            "retry_after": null,
+            "platform_code": null
+          },
+          "comments": {
+            "kind": "unsupported",
+            "message": "TikTok: reading comments is not available through the official API with the access this app has.",
+            "status": null,
+            "retry_after": null,
+            "platform_code": null
+          }
+        },
+        "metrics_note": "This TikTok post is private (SELF_ONLY), so TikTok gives no public post id and its API does not return it. Its data is unavailable until it is public.",
+        "unavailable_metrics": [
+          "likes",
+          "comments",
+          "shares",
+          "reach",
+          "impressions",
+          "clicks",
+          "conversions"
+        ]
+      }
+    ]
+  },
+  "notes": [
+    "Token values are never stored in this file.",
+    "Private (SELF_ONLY) posts return no public post id: TikTok's publish_id is kept as the reference.",
+    "Metrics/comments are reported unavailable (not 0) and no analytics snapshot was stored."
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "engine": "transformer_v2",
+  "labels": [
+    "negative",
+    "neutral",
+    "positive"
+  ],
+  "base": {
+    "name": "xlm-roberta-base",
+    "repo": "FacebookAI/xlm-roberta-base",
+    "revision": "e73636d4f797dec63c3081bb6ed5c7b0bb3f2089",
+    "license": "MIT (model card metadata 'license: mit' and HF tag license:mit at the pinned revision)",
+    "verified_sha256": {
+      "config.json": "d66ed8cd4f2a93b358c245e50736fa389ed4f35c0bae7aad0b32abb20c62b579",
+      "sentencepiece.bpe.model": "cfc8146abe2a0488e9e2a0c56de7952f7c11ab059eca145a0a727afce0db2865",
+      "tokenizer.json": "a898ea75433890f6610f4e470b8ebeb0c21dce5c8dd61f892eb09eb5919d2e2c",
+      "tokenizer_config.json": "994f46754c5bf4014f1aa92d34b1374319c3a6b3f702105cd5b742beaecd18ce",
+      "model.safetensors": "6fd4797bc397c3b8b55d6bb5740366b57e6a3ce91c04c77f22aafc0c128e6feb"
+    }
+  },
+  "status": "research prototype - evaluated on held-out data only; not validated for production use",
+  "training_data": "Approved 24,000-row balanced subset (ar/en x 3 classes) of the cleaned train split: MultiLingualSentiment (customer-facing domains), SemEval-2017 Task 4, HARD (binary, capped)",
+  "selection_and_calibration": "stratified holdout from the train split",
+  "test_macro_f1_3class": 0.6735,
+  "test_by_language_macro_f1": {
+    "ar": 0.6776,
+    "en": 0.6709
+  },
+  "known_limitations": [
+    "Neutral exists only in some domains; domains without neutral are reported per class only.",
+    "Banking reviews are 97% negative; no banking-domain performance claim is made.",
+    "MLS review labels are derived from star ratings (label noise).",
+    "HARD is binary; its results are reported separately on negative/positive only."
+  ]
+}

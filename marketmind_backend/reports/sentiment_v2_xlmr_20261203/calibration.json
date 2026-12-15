@@ -1,0 +1,9 @@
+{
+  "temperature": 1.2055,
+  "low_confidence_threshold": 0.5,
+  "ece_before": 0.0532,
+  "ece_after": 0.0164,
+  "coverage_at_threshold": 0.816,
+  "accuracy_at_threshold": 0.7422,
+  "fitted_on": "selection holdout from the train split (not validation, not test)"
+}

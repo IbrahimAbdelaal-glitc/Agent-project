@@ -1,0 +1,231 @@
+{
+ "scenario": "A - simulation",
+ "environment": "Claude container (Linux, Python 3.13), mock LLM, FAKE sentiment stand-in",
+ "steps": [
+  {
+   "step": "create campaign (Agent 1)",
+   "http": 201,
+   "ms": 65.2
+  },
+  {
+   "step": "approve all + simulate (Agent 2)",
+   "http": 200,
+   "ms": 71.2
+  },
+  {
+   "step": "import SIMULATED metrics",
+   "http": 201,
+   "ms": 20.7
+  },
+  {
+   "step": "import SIMULATED comments",
+   "http": 201,
+   "ms": 5.0
+  },
+  {
+   "step": "analyze (Agents 3 + 4)",
+   "http": 200,
+   "ms": 27.4
+  }
+ ],
+ "posts_generated": [
+  {
+   "id": 1,
+   "generated_by": "template",
+   "content_provenance": "RULE_BASED",
+   "status": "Pending Approval"
+  },
+  {
+   "id": 2,
+   "generated_by": "template",
+   "content_provenance": "RULE_BASED",
+   "status": "Pending Approval"
+  },
+  {
+   "id": 3,
+   "generated_by": "template",
+   "content_provenance": "RULE_BASED",
+   "status": "Pending Approval"
+  },
+  {
+   "id": 4,
+   "generated_by": "template",
+   "content_provenance": "RULE_BASED",
+   "status": "Pending Approval"
+  }
+ ],
+ "after_execution": [
+  {
+   "id": 1,
+   "status": "Simulated",
+   "execution_provenance": "SIMULATED",
+   "platform_post_id": null
+  },
+  {
+   "id": 2,
+   "status": "Simulated",
+   "execution_provenance": "SIMULATED",
+   "platform_post_id": null
+  },
+  {
+   "id": 3,
+   "status": "Simulated",
+   "execution_provenance": "SIMULATED",
+   "platform_post_id": null
+  },
+  {
+   "id": 4,
+   "status": "Simulated",
+   "execution_provenance": "SIMULATED",
+   "platform_post_id": null
+  }
+ ],
+ "typed_real_comment_rejected": {
+  "http": 422,
+  "message": "'real' comments are recorded only by Sync from a connected platform API. Comments you paste are 'manual' (USER_PROVIDED)."
+ },
+ "analytics": {
+  "performance_label": "simulated",
+  "performance_provenance": [
+   "SIMULATED"
+  ],
+  "kpis": {
+   "total_posts": 4,
+   "total_engagement": 294,
+   "total_reach": 5200,
+   "total_clicks": 110,
+   "total_conversions": 6,
+   "campaign_engagement_rate": 5.65,
+   "campaign_ctr": 1.34,
+   "campaign_conversion_rate": 5.45,
+   "average_frequency": 1.58,
+   "performance_status": "Average Performance"
+  },
+  "audience_label": "simulated",
+  "audience_provenance": "REAL_LOCAL_MODEL",
+  "comment_provenance": [
+   "SIMULATED"
+  ],
+  "sentiment_engine": "fake_test_engine",
+  "valid_for_decisions": true
+ },
+ "recommendations": [
+  {
+   "rule": "R2_BEST_VS_WORST",
+   "confidence": "low",
+   "provenance": "RULE_BASED",
+   "expected_impact": "Estimate (not measured): narrows the gap between the weakest",
+   "limitations": [
+    "Based on SIMULATED data: for demonstration only, not real performance."
+   ]
+  },
+  {
+   "rule": "R4_NEGATIVE_SENTIMENT",
+   "confidence": "low",
+   "provenance": "RULE_BASED",
+   "expected_impact": "Estimate (not measured): less negative sentiment in later po",
+   "limitations": [
+    "Based on SIMULATED comments: for demonstration only."
+   ]
+  },
+  {
+   "rule": "R7_QUESTIONS",
+   "confidence": "medium",
+   "provenance": "RULE_BASED",
+   "expected_impact": "Estimate (not measured): fewer unanswered objections",
+   "limitations": [
+    "Detected by '?' in comments, not by the sentiment model."
+   ]
+  },
+  {
+   "rule": "R5_SCALE",
+   "confidence": "low",
+   "provenance": "RULE_BASED",
+   "expected_impact": "Estimate (not measured): more results at a similar rate (dim",
+   "limitations": [
+    "Based on SIMULATED data: for demonstration only, not real performance."
+   ]
+  }
+ ],
+ "workflow_trace": {
+  "thread_id": "campaign-1-run-1",
+  "status": "completed",
+  "history": [
+   {
+    "step": "validate",
+    "status": "ok",
+    "ms": 2,
+    "detail": "Campaign brief is valid"
+   },
+   {
+    "step": "strategy_content",
+    "status": "ok",
+    "ms": 1,
+    "detail": "Strategy + 4 posts generated (template)"
+   },
+   {
+    "step": "persist_drafts",
+    "status": "ok",
+    "ms": 20,
+    "detail": "Saved strategy v1 and 4 drafts (Pending Approval)"
+   },
+   {
+    "step": "human_review",
+    "status": "ok",
+    "ms": 12,
+    "detail": "4 approved, 0 rejected"
+   },
+   {
+    "step": "execute",
+    "status": "ok",
+    "ms": 46,
+    "detail": "4 posts scheduled"
+   },
+   {
+    "step": "await_data",
+    "status": "ok",
+    "ms": 2,
+    "detail": "Analysis requested"
+   },
+   {
+    "step": "analytics",
+    "status": "ok",
+    "ms": 8,
+    "detail": "performance=available, audience=available"
+   },
+   {
+    "step": "decision",
+    "status": "ok",
+    "ms": 4,
+    "detail": "4 recommendations"
+   },
+   {
+    "step": "finalize",
+    "status": "ok",
+    "ms": 2,
+    "detail": "Workflow completed"
+   }
+  ]
+ },
+ "no_fake_connection_shown": [
+  {
+   "platform": "facebook",
+   "status": "not_connected",
+   "connected": false
+  },
+  {
+   "platform": "instagram",
+   "status": "not_connected",
+   "connected": false
+  }
+ ],
+ "dashboard": {
+  "data_labels": [
+   "simulated"
+  ],
+  "provenance": [
+   "SIMULATED"
+  ],
+  "execution_mode": "simulation"
+ }
+}

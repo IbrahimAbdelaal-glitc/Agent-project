@@ -1,0 +1,31 @@
+{
+  "_note": "Hand-written marketing feedback for QUALITATIVE checks only. Not a benchmark, never used for training. 'expected' is the author's reading; 'mixed' items have no single correct label.",
+  "items": [
+    {"lang": "en", "kind": "positive", "expected": "positive", "text": "The product quality is excellent."},
+    {"lang": "en", "kind": "negative", "expected": "negative", "text": "The delivery was late and customer service was terrible."},
+    {"lang": "en", "kind": "neutral", "expected": "neutral", "text": "The price is reasonable."},
+    {"lang": "en", "kind": "mixed", "expected": "mixed", "text": "I like the product, but the shipping was disappointing."},
+    {"lang": "en", "kind": "question", "expected": "neutral", "text": "Can you tell me more about the available features?"},
+    {"lang": "en", "kind": "mixed", "expected": "mixed", "text": "The product is good, but it is too expensive."},
+    {"lang": "en", "kind": "negative", "expected": "negative", "text": "Terrible delivery, very slow and bad service"},
+    {"lang": "en", "kind": "positive", "expected": "positive", "text": "Love it! Fast shipping and it works perfectly."},
+    {"lang": "en", "kind": "sarcasm", "expected": "negative", "text": "Great, another week of waiting for my order. Amazing service as always."},
+    {"lang": "en", "kind": "short", "expected": "positive", "text": "Perfect!"},
+    {"lang": "en", "kind": "short", "expected": "negative", "text": "Never again."},
+    {"lang": "en", "kind": "neutral", "expected": "neutral", "text": "Do you ship to Alexandria?"},
+    {"lang": "en", "kind": "long", "expected": "negative", "text": "I ordered the jacket two weeks ago, paid for express shipping, and it still has not arrived. I contacted support three times and every time they promised a call back that never happened. Very disappointed with this store."},
+    {"lang": "ar", "kind": "positive", "expected": "positive", "text": "المنتج ممتاز والخدمة كانت رائعة."},
+    {"lang": "ar", "kind": "negative", "expected": "negative", "text": "التوصيل اتأخر جدًا وخدمة العملاء سيئة."},
+    {"lang": "ar", "kind": "neutral", "expected": "neutral", "text": "السعر مناسب."},
+    {"lang": "ar", "kind": "mixed", "expected": "mixed", "text": "المنتج حلو بس الشحن كان سيئ."},
+    {"lang": "ar", "kind": "question", "expected": "neutral", "text": "ممكن أعرف تفاصيل أكتر عن المنتج؟"},
+    {"lang": "ar", "kind": "mixed", "expected": "mixed", "text": "الجودة كويسة لكن السعر غالي."},
+    {"lang": "ar", "kind": "positive_msa", "expected": "positive", "text": "تجربة رائعة، المنتج يستحق كل قرش وأنصح الجميع بشرائه."},
+    {"lang": "ar", "kind": "negative_msa", "expected": "negative", "text": "للأسف المنتج وصل تالفاً ولم يتم الرد على شكواي حتى الآن."},
+    {"lang": "ar", "kind": "sarcasm", "expected": "negative", "text": "حلو أوي إن الأوردر يوصل بعد شهر، شكراً على السرعة الرهيبة."},
+    {"lang": "ar", "kind": "short", "expected": "positive", "text": "تحفة"},
+    {"lang": "ar", "kind": "short", "expected": "negative", "text": "زفت"},
+    {"lang": "ar", "kind": "question", "expected": "neutral", "text": "هل يوجد توصيل للإسكندرية؟"},
+    {"lang": "ar", "kind": "long", "expected": "positive", "text": "اشتريت الجاكيت الأسبوع اللي فات وبصراحة الخامة ممتازة والمقاس مظبوط، والتغليف كان محترم جدًا. أكيد هشتري تاني."}
+  ]
+}

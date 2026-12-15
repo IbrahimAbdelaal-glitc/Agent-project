@@ -1,0 +1,662 @@
+{
+ "extracted_at": "2026-12-15",
+ "source": "data/marketmind.db on the user's Windows PC (read-only)",
+ "campaigns": [
+  {
+   "id": 3,
+   "name": "FB Live Test 1",
+   "platform": "Facebook",
+   "goal": "Engagement",
+   "workflow_status": "completed",
+   "created_at": "2026-12-15 16:40:02",
+   "workflow_runs": [
+    {
+     "thread_id": "campaign-3-run-1",
+     "status": "completed",
+     "current_step": "finalize",
+     "started_at": "2026-12-15 16:40:02",
+     "updated_at": "2026-12-15 16:50:09",
+     "error": null
+    }
+   ],
+   "posts": [
+    {
+     "id": 9,
+     "platform": "Facebook",
+     "status": "Published",
+     "approval_status": "Approved",
+     "execution_mode": "live",
+     "generated_by": "template",
+     "platform_post_id": "1563289893529525_122100142443582924",
+     "permalink": "https://www.facebook.com/122100142467582924/posts/122100142443582924",
+     "published_at": "2026-12-15 16:44:11",
+     "has_media": 0
+    }
+   ],
+   "publish_attempts": [
+    {
+     "id": 1,
+     "post_id": 9,
+     "mode": "live",
+     "status": "succeeded",
+     "outcome": null,
+     "error": null,
+     "created_at": "2026-12-15 16:44:08",
+     "finished_at": "2026-12-15 16:44:11"
+    }
+   ],
+   "comments": [
+    {
+     "id": 1,
+     "post_id": 9,
+     "data_source": "real",
+     "platform_comment_id": "122100142443582924_2143035313268050",
+     "fetched_at": "2026-12-15 16:50:16",
+     "sentiment_label": "positive",
+     "confidence": 0.924,
+     "text": "loved it"
+    },
+    {
+     "id": 2,
+     "post_id": 9,
+     "data_source": "real",
+     "platform_comment_id": "122100142443582924_1812500226493577",
+     "fetched_at": "2026-12-15 16:50:16",
+     "sentiment_label": "positive",
+     "confidence": 0.934,
+     "text": "nice"
+    },
+    {
+     "id": 3,
+     "post_id": 9,
+     "data_source": "real",
+     "platform_comment_id": "122100142443582924_4701491090118160",
+     "fetched_at": "2026-12-15 16:50:16",
+     "sentiment_label": "positive",
+     "confidence": 0.926,
+     "text": "good"
+    },
+    {
+     "id": 4,
+     "post_id": 9,
+     "data_source": "real",
+     "platform_comment_id": "122100142443582924_2344128229699917",
+     "fetched_at": "2026-12-15 16:50:16",
+     "sentiment_label": "negative",
+     "confidence": 0.692,
+     "text": "bad"
+    },
+    {
+     "id": 5,
+     "post_id": 9,
+     "data_source": "real",
+     "platform_comment_id": "122100142443582924_3827727900727161",
+     "fetched_at": "2026-12-15 16:50:16",
+     "sentiment_label": "negative",
+     "confidence": 0.742,
+     "text": "hate it"
+    },
+    {
+     "id": 6,
+     "post_id": 9,
+     "data_source": "real",
+     "platform_comment_id": "122100142443582924_1172507168878425",
+     "fetched_at": "2026-12-15 17:18:39",
+     "sentiment_label": "positive",
+     "confidence": 0.861,
+     "text": "فكرة ممتازة، بالتوفيق"
+    },
+    {
+     "id": 7,
+     "post_id": 9,
+     "data_source": "real",
+     "platform_comment_id": "122100142443582924_2241773610057270",
+     "fetched_at": "2026-12-15 17:18:39",
+     "sentiment_label": "uncertain",
+     "confidence": 0.459,
+     "text": "متاح امتى؟"
+    },
+    {
+     "id": 8,
+     "post_id": 9,
+     "data_source": "real",
+     "platform_comment_id": "122100142443582924_1723482939127762",
+     "fetched_at": "2026-12-15 17:18:39",
+     "sentiment_label": "negative",
+     "confidence": 0.928,
+     "text": "الخدمة بطيئة جداً ومش واضحة"
+    },
+    {
+     "id": 9,
+     "post_id": 9,
+     "data_source": "real",
+     "platform_comment_id": "122100142443582924_1202716462707438",
+     "fetched_at": "2026-12-15 17:18:39",
+     "sentiment_label": "negative",
+     "confidence": 0.898,
+     "text": "How much does it cost?"
+    }
+   ],
+   "metric_snapshots": [
+    {
+     "id": 2,
+     "post_id": 9,
+     "data_source": "real",
+     "likes": 1,
+     "comments": 5,
+     "shares": 0,
+     "reach": 0,
+     "impressions": 0,
+     "clicks": 0,
+     "conversions": 0,
+     "unavailable_json": "[\"clicks\", \"conversions\", \"impressions\", \"reach\"]",
+     "raw_json": "{\"post_fields\": {\"reactions\": 1, \"comments\": 5, \"shares\": 0}, \"insights\": {}}",
+     "fetched_at": "2026-12-15 16:50:17"
+    },
+    {
+     "id": 3,
+     "post_id": 9,
+     "data_source": "real",
+     "likes": 1,
+     "comments": 9,
+     "shares": 0,
+     "reach": 0,
+     "impressions": 0,
+     "clicks": 0,
+     "conversions": 0,
+     "unavailable_json": "[\"clicks\", \"conversions\", \"impressions\", \"reach\"]",
+     "raw_json": "{\"post_fields\": {\"reactions\": 1, \"comments\": 9, \"shares\": 0}, \"insights\": {}}",
+     "fetched_at": "2026-12-15 17:18:39"
+    },
+    {
+     "id": 4,
+     "post_id": 9,
+     "data_source": "real",
+     "likes": 1,
+     "comments": 9,
+     "shares": 0,
+     "reach": 1,
+     "impressions": 1,
+     "clicks": 0,
+     "conversions": 0,
+     "unavailable_json": "[\"conversions\"]",
+     "raw_json": "{\"post_fields\": {\"reactions\": 1, \"comments\": 9, \"shares\": 0}, \"insights\": {\"post_total_media_view_unique\": 1, \"post_media_view\": 1, \"post_clicks\": 0}}",
+     "fetched_at": "2026-12-15 17:25:21"
+    }
+   ],
+   "recommendations": [
+    {
+     "run": 1,
+     "rule": "R0_NO_DATA",
+     "status": "superseded",
+     "priority": "high",
+     "confidence": "high",
+     "provenance": "RULE_BASED",
+     "action": "Record performance data for the published posts"
+    },
+    {
+     "run": 2,
+     "rule": "R4_NEGATIVE_SENTIMENT",
+     "status": "superseded",
+     "priority": "medium",
+     "confidence": "medium",
+     "provenance": "RULE_BASED",
+     "action": "Respond to recurring complaints"
+    },
+    {
+     "run": 3,
+     "rule": "R4_NEGATIVE_SENTIMENT",
+     "status": "superseded",
+     "priority": "high",
+     "confidence": "medium",
+     "provenance": "RULE_BASED",
+     "action": "Respond to recurring complaints"
+    },
+    {
+     "run": 3,
+     "rule": "R7_QUESTIONS",
+     "status": "superseded",
+     "priority": "low",
+     "confidence": "medium",
+     "provenance": "RULE_BASED",
+     "action": "Answer the recurring audience questions in a dedicated FAQ post or pinned reply"
+    },
+    {
+     "run": 4,
+     "rule": "R4_NEGATIVE_SENTIMENT",
+     "status": "proposed",
+     "priority": "high",
+     "confidence": "medium",
+     "provenance": "RULE_BASED",
+     "action": "Respond to recurring complaints"
+    },
+    {
+     "run": 4,
+     "rule": "R1_CTR_GAP",
+     "status": "proposed",
+     "priority": "high",
+     "confidence": "low",
+     "provenance": "RULE_BASED",
+     "action": "Make the call to action specific and visible early (e.g. what to click and why now)"
+    },
+    {
+     "run": 4,
+     "rule": "R7_QUESTIONS",
+     "status": "proposed",
+     "priority": "low",
+     "confidence": "medium",
+     "provenance": "RULE_BASED",
+     "action": "Answer the recurring audience questions in a dedicated FAQ post or pinned reply"
+    }
+   ],
+   "agent_memory": [
+    {
+     "timestamp": "2026-12-15 16:40:03",
+     "step_name": "Strategy_Content",
+     "rationale": "Agent 1 produced strategy v1 and 1 draft posts for review."
+    },
+    {
+     "timestamp": "2026-12-15 16:43:22",
+     "step_name": "Human_Review",
+     "rationale": "User review recorded. Only approved posts move to execution."
+    },
+    {
+     "timestamp": "2026-12-15 16:43:22",
+     "step_name": "Campaign_Execution",
+     "rationale": "Agent 2 scheduled approved posts."
+    },
+    {
+     "timestamp": "2026-12-15 16:50:09",
+     "step_name": "Analytics_Audience",
+     "rationale": "Agent 3 analyzed available performance data and comments."
+    },
+    {
+     "timestamp": "2026-12-15 16:50:09",
+     "step_name": "Decision_Optimization",
+     "rationale": "Agent 4 produced evidence-based recommendations from Agent 3's report."
+    },
+    {
+     "timestamp": "2026-12-15 16:50:17",
+     "step_name": "Platform_Sync",
+     "rationale": "Fetched real post data, comments and metrics from connected platform APIs."
+    },
+    {
+     "timestamp": "2026-12-15 16:50:23",
+     "step_name": "Decision_Optimization",
+     "rationale": "Agent 4 produced evidence-based recommendations from Agent 3's report."
+    },
+    {
+     "timestamp": "2026-12-15 17:18:40",
+     "step_name": "Platform_Sync",
+     "rationale": "Fetched real post data, comments and metrics from connected platform APIs."
+    },
+    {
+     "timestamp": "2026-12-15 17:19:01",
+     "step_name": "Decision_Optimization",
+     "rationale": "Agent 4 produced evidence-based recommendations from Agent 3's report."
+    },
+    {
+     "timestamp": "2026-12-15 17:25:21",
+     "step_name": "Platform_Sync",
+     "rationale": "Fetched real post data, comments and metrics from connected platform APIs."
+    },
+    {
+     "timestamp": "2026-12-15 17:25:32",
+     "step_name": "Decision_Optimization",
+     "rationale": "Agent 4 produced evidence-based recommendations from Agent 3's report."
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "name": "IG Live Test 3",
+   "platform": "Instagram",
+   "goal": "Engagement",
+   "workflow_status": "completed",
+   "created_at": "2026-12-15 18:22:11",
+   "workflow_runs": [
+    {
+     "thread_id": "campaign-7-run-1",
+     "status": "completed",
+     "current_step": "finalize",
+     "started_at": "2026-12-15 18:22:11",
+     "updated_at": "2026-12-15 18:25:41",
+     "error": null
+    }
+   ],
+   "posts": [
+    {
+     "id": 13,
+     "platform": "Instagram",
+     "status": "Published",
+     "approval_status": "Approved",
+     "execution_mode": "live",
+     "generated_by": "template",
+     "platform_post_id": "18058523783813310",
+     "permalink": "https://www.instagram.com/p/Dg-qcmUDlKm/",
+     "published_at": "2026-12-15 18:23:20",
+     "has_media": 1
+    }
+   ],
+   "publish_attempts": [
+    {
+     "id": 3,
+     "post_id": 13,
+     "mode": "live",
+     "status": "succeeded",
+     "outcome": null,
+     "error": null,
+     "created_at": "2026-12-15 18:23:04",
+     "finished_at": "2026-12-15 18:23:20"
+    }
+   ],
+   "comments": [
+    {
+     "id": 10,
+     "post_id": 13,
+     "data_source": "real",
+     "platform_comment_id": "18124603351956619",
+     "fetched_at": "2026-12-15 18:25:36",
+     "sentiment_label": "negative",
+     "confidence": 0.777,
+     "text": "ودي"
+    },
+    {
+     "id": 11,
+     "post_id": 13,
+     "data_source": "real",
+     "platform_comment_id": "18125574412985705",
+     "fetched_at": "2026-12-15 18:25:36",
+     "sentiment_label": "neutral",
+     "confidence": 0.513,
+     "text": "؟؟"
+    },
+    {
+     "id": 12,
+     "post_id": 13,
+     "data_source": "real",
+     "platform_comment_id": "18200196094398153",
+     "fetched_at": "2026-12-15 18:25:36",
+     "sentiment_label": "negative",
+     "confidence": 0.56,
+     "text": "بكام"
+    },
+    {
+     "id": 13,
+     "post_id": 13,
+     "data_source": "real",
+     "platform_comment_id": "18144010813652568",
+     "fetched_at": "2026-12-15 18:25:36",
+     "sentiment_label": "neutral",
+     "confidence": 0.501,
+     "text": "امتي؟"
+    },
+    {
+     "id": 14,
+     "post_id": 13,
+     "data_source": "real",
+     "platform_comment_id": "18104725541655415",
+     "fetched_at": "2026-12-15 18:25:36",
+     "sentiment_label": "negative",
+     "confidence": 0.524,
+     "text": "وحش"
+    },
+    {
+     "id": 15,
+     "post_id": 13,
+     "data_source": "real",
+     "platform_comment_id": "17898386826435058",
+     "fetched_at": "2026-12-15 18:25:36",
+     "sentiment_label": "positive",
+     "confidence": 0.564,
+     "text": "جامد"
+    },
+    {
+     "id": 16,
+     "post_id": 13,
+     "data_source": "real",
+     "platform_comment_id": "18144963670713691",
+     "fetched_at": "2026-12-15 18:25:36",
+     "sentiment_label": "positive",
+     "confidence": 0.934,
+     "text": "nice"
+    }
+   ],
+   "metric_snapshots": [
+    {
+     "id": 5,
+     "post_id": 13,
+     "data_source": "real",
+     "likes": 1,
+     "comments": 7,
+     "shares": 0,
+     "reach": 0,
+     "impressions": 0,
+     "clicks": 0,
+     "conversions": 0,
+     "unavailable_json": "[\"clicks\", \"conversions\", \"impressions\", \"reach\", \"shares\"]",
+     "raw_json": "{\"media_fields\": {\"likes\": 1, \"comments\": 7}, \"insights\": {}}",
+     "fetched_at": "2026-12-15 18:25:38"
+    },
+    {
+     "id": 6,
+     "post_id": 13,
+     "data_source": "real",
+     "likes": 1,
+     "comments": 7,
+     "shares": 0,
+     "reach": 0,
+     "impressions": 0,
+     "clicks": 0,
+     "conversions": 0,
+     "unavailable_json": "[\"clicks\", \"conversions\", \"impressions\", \"reach\", \"shares\"]",
+     "raw_json": "{\"media_fields\": {\"likes\": 1, \"comments\": 7}, \"insights\": {}}",
+     "fetched_at": "2026-12-15 18:26:32"
+    },
+    {
+     "id": 7,
+     "post_id": 13,
+     "data_source": "real",
+     "likes": 1,
+     "comments": 7,
+     "shares": 0,
+     "reach": 0,
+     "impressions": 0,
+     "clicks": 0,
+     "conversions": 0,
+     "unavailable_json": "[\"clicks\", \"conversions\"]",
+     "raw_json": "{\"media_fields\": {\"likes\": 1, \"comments\": 7}, \"insights\": {\"reach\": 0, \"views\": 0, \"shares\": 0}}",
+     "fetched_at": "2026-12-15 18:41:14"
+    }
+   ],
+   "recommendations": [
+    {
+     "run": 1,
+     "rule": "R4_NEGATIVE_SENTIMENT",
+     "status": "superseded",
+     "priority": "medium",
+     "confidence": "medium",
+     "provenance": "RULE_BASED",
+     "action": "Respond to recurring complaints"
+    },
+    {
+     "run": 1,
+     "rule": "R7_QUESTIONS",
+     "status": "superseded",
+     "priority": "low",
+     "confidence": "medium",
+     "provenance": "RULE_BASED",
+     "action": "Answer the recurring audience questions in a dedicated FAQ post or pinned reply"
+    },
+    {
+     "run": 2,
+     "rule": "R4_NEGATIVE_SENTIMENT",
+     "status": "superseded",
+     "priority": "medium",
+     "confidence": "medium",
+     "provenance": "RULE_BASED",
+     "action": "Respond to recurring complaints"
+    },
+    {
+     "run": 2,
+     "rule": "R7_QUESTIONS",
+     "status": "superseded",
+     "priority": "low",
+     "confidence": "medium",
+     "provenance": "RULE_BASED",
+     "action": "Answer the recurring audience questions in a dedicated FAQ post or pinned reply"
+    },
+    {
+     "run": 3,
+     "rule": "R4_NEGATIVE_SENTIMENT",
+     "status": "superseded",
+     "priority": "medium",
+     "confidence": "medium",
+     "provenance": "RULE_BASED",
+     "action": "Respond to recurring complaints"
+    },
+    {
+     "run": 3,
+     "rule": "R7_QUESTIONS",
+     "status": "superseded",
+     "priority": "low",
+     "confidence": "medium",
+     "provenance": "RULE_BASED",
+     "action": "Answer the recurring audience questions in a dedicated FAQ post or pinned reply"
+    },
+    {
+     "run": 4,
+     "rule": "R4_NEGATIVE_SENTIMENT",
+     "status": "superseded",
+     "priority": "medium",
+     "confidence": "medium",
+     "provenance": "RULE_BASED",
+     "action": "Respond to recurring complaints"
+    },
+    {
+     "run": 4,
+     "rule": "R7_QUESTIONS",
+     "status": "superseded",
+     "priority": "low",
+     "confidence": "medium",
+     "provenance": "RULE_BASED",
+     "action": "Answer the recurring audience questions in a dedicated FAQ post or pinned reply"
+    },
+    {
+     "run": 5,
+     "rule": "R4_NEGATIVE_SENTIMENT",
+     "status": "proposed",
+     "priority": "medium",
+     "confidence": "medium",
+     "provenance": "RULE_BASED",
+     "action": "Respond to recurring complaints"
+    },
+    {
+     "run": 5,
+     "rule": "R7_QUESTIONS",
+     "status": "proposed",
+     "priority": "low",
+     "confidence": "medium",
+     "provenance": "RULE_BASED",
+     "action": "Answer the recurring audience questions in a dedicated FAQ post or pinned reply"
+    }
+   ],
+   "agent_memory": [
+    {
+     "timestamp": "2026-12-15 18:22:11",
+     "step_name": "Strategy_Content",
+     "rationale": "Agent 1 produced strategy v1 and 1 draft posts for review."
+    },
+    {
+     "timestamp": "2026-12-15 18:22:35",
+     "step_name": "Human_Review",
+     "rationale": "User review recorded. Only approved posts move to execution."
+    },
+    {
+     "timestamp": "2026-12-15 18:22:35",
+     "step_name": "Campaign_Execution",
+     "rationale": "Agent 2 scheduled approved posts."
+    },
+    {
+     "timestamp": "2026-12-15 18:25:38",
+     "step_name": "Platform_Sync",
+     "rationale": "Fetched real post data, comments and metrics from connected platform APIs."
+    },
+    {
+     "timestamp": "2026-12-15 18:25:41",
+     "step_name": "Analytics_Audience",
+     "rationale": "Agent 3 analyzed available performance data and comments."
+    },
+    {
+     "timestamp": "2026-12-15 18:25:41",
+     "step_name": "Decision_Optimization",
+     "rationale": "Agent 4 produced evidence-based recommendations from Agent 3's report."
+    },
+    {
+     "timestamp": "2026-12-15 18:26:32",
+     "step_name": "Platform_Sync",
+     "rationale": "Fetched real post data, comments and metrics from connected platform APIs."
+    },
+    {
+     "timestamp": "2026-12-15 18:26:33",
+     "step_name": "Decision_Optimization",
+     "rationale": "Agent 4 produced evidence-based recommendations from Agent 3's report."
+    },
+    {
+     "timestamp": "2026-12-15 18:26:35",
+     "step_name": "Decision_Optimization",
+     "rationale": "Agent 4 produced evidence-based recommendations from Agent 3's report."
+    },
+    {
+     "timestamp": "2026-12-15 18:41:14",
+     "step_name": "Platform_Sync",
+     "rationale": "Fetched real post data, comments and metrics from connected platform APIs."
+    },
+    {
+     "timestamp": "2026-12-15 18:41:16",
+     "step_name": "Decision_Optimization",
+     "rationale": "Agent 4 produced evidence-based recommendations from Agent 3's report."
+    },
+    {
+     "timestamp": "2026-12-15 18:41:17",
+     "step_name": "Decision_Optimization",
+     "rationale": "Agent 4 produced evidence-based recommendations from Agent 3's report."
+    }
+   ]
+  }
+ ],
+ "failed_instagram_attempts": [],
+ "connections": [
+  {
+   "platform": "facebook",
+   "status": "connected",
+   "account_id": "1563289893529525",
+   "account_name": "MarketMind AI Demo",
+   "account_type": "facebook_page",
+   "scopes_json": "[\"instagram_basic\", \"instagram_content_publish\", \"instagram_manage_comments\", \"instagram_manage_contents\", \"instagram_manage_insights\", \"pages_manage_engagement\", \"pages_manage_posts\", \"pages_read_engagement\", \"pages_read_user_content\", \"pages_show_list\", \"public_profile\", \"read_insights\"]",
+   "connected_at": "2026-12-15 17:56:49",
+   "last_validated_at": "2026-12-15 19:03:59",
+   "last_error": null,
+   "token_prefix": "gAAAAA"
+  },
+  {
+   "platform": "instagram",
+   "status": "connected",
+   "account_id": "17841451069828806",
+   "account_name": "aure.nzaaurenza",
+   "account_type": "instagram_business",
+   "scopes_json": "[\"instagram_basic\", \"instagram_content_publish\", \"instagram_manage_comments\", \"instagram_manage_contents\", \"instagram_manage_insights\"]",
+   "connected_at": "2026-12-15 17:56:49",
+   "last_validated_at": "2026-12-15 18:02:20",
+   "last_error": null,
+   "token_prefix": "gAAAAA"
+  }
+ ],
+ "errors_in_system_logs": [
+  {
+   "timestamp": "2026-12-15 18:17:51",
+   "component": "Publisher",
+   "message": "Post 12 failed: Meta API error 36003/2207009: The aspect ratio is not supported."
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+.env
+__pycache__/
+.pytest_cache/
+data/*.db
+data/*.db-*
+data/*.csv
+models/glove-wiki-gigaword-100.kv*
+.venv/
+data/sentiment_v2/
+models/base/
+models/sentiment_v2/*.safetensors
+models/sentiment_v2/test_predictions.parquet

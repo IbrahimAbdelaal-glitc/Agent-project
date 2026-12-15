@@ -1,0 +1,868 @@
+{
+  "training_subset": {
+    "rows": 24000,
+    "by_language_label": [
+      {
+        "language": "ar",
+        "label": "negative",
+        "n": 4000
+      },
+      {
+        "language": "ar",
+        "label": "neutral",
+        "n": 4000
+      },
+      {
+        "language": "ar",
+        "label": "positive",
+        "n": 4000
+      },
+      {
+        "language": "en",
+        "label": "negative",
+        "n": 4000
+      },
+      {
+        "language": "en",
+        "label": "neutral",
+        "n": 4000
+      },
+      {
+        "language": "en",
+        "label": "positive",
+        "n": 4000
+      }
+    ],
+    "by_language_dataset": [
+      {
+        "language": "ar",
+        "dataset": "hard",
+        "n": 2000
+      },
+      {
+        "language": "ar",
+        "dataset": "mls",
+        "n": 9459
+      },
+      {
+        "language": "ar",
+        "dataset": "semeval2017",
+        "n": 541
+      },
+      {
+        "language": "en",
+        "dataset": "mls",
+        "n": 10720
+      },
+      {
+        "language": "en",
+        "dataset": "semeval2017",
+        "n": 1280
+      }
+    ],
+    "by_language_domain": [
+      {
+        "language": "ar",
+        "domain": "company reviews",
+        "n": 2544
+      },
+      {
+        "language": "ar",
+        "domain": "hotel reviews",
+        "n": 2000
+      },
+      {
+        "language": "ar",
+        "domain": "reviews (hotels, books, movies, products and a few airlines)",
+        "n": 3445
+      },
+      {
+        "language": "ar",
+        "domain": "tweets",
+        "n": 4011
+      },
+      {
+        "language": "en",
+        "domain": "GPT reviews",
+        "n": 566
+      },
+      {
+        "language": "en",
+        "domain": "airlines reviews",
+        "n": 984
+      },
+      {
+        "language": "en",
+        "domain": "amazon reviews",
+        "n": 1728
+      },
+      {
+        "language": "en",
+        "domain": "app reviews",
+        "n": 2240
+      },
+      {
+        "language": "en",
+        "domain": "banking reviews",
+        "n": 305
+      },
+      {
+        "language": "en",
+        "domain": "company reviews",
+        "n": 535
+      },
+      {
+        "language": "en",
+        "domain": "hotel reviews",
+        "n": 1858
+      },
+      {
+        "language": "en",
+        "domain": "places reviews",
+        "n": 1262
+      },
+      {
+        "language": "en",
+        "domain": "restaurant reviews",
+        "n": 1231
+      },
+      {
+        "language": "en",
+        "domain": "tweets",
+        "n": 1291
+      }
+    ],
+    "by_language_source": [
+      {
+        "language": "ar",
+        "source": "hard_balanced",
+        "n": 2000
+      },
+      {
+        "language": "ar",
+        "source": "https://www.kaggle.com/competitions/arabic-sentiment-analysis-2021-kaust/data",
+        "n": 3470
+      },
+      {
+        "language": "ar",
+        "source": "https://www.kaggle.com/datasets/abedkhooli/arabic-100k-reviews",
+        "n": 3445
+      },
+      {
+        "language": "ar",
+        "source": "https://www.kaggle.com/datasets/fahdseddik/arabic-company-reviews",
+        "n": 2544
+      },
+      {
+        "language": "ar",
+        "source": "semeval2017_ar_xlmt",
+        "n": 541
+      },
+      {
+        "language": "en",
+        "source": "https://huggingface.co/datasets/Andyrasika/amazon-sentiment-dataset",
+        "n": 721
+      },
+      {
+        "language": "en",
+        "source": "https://huggingface.co/datasets/Gopalatius/google-play-review",
+        "n": 578
+      },
+      {
+        "language": "en",
+        "source": "https://huggingface.co/datasets/Yelp/yelp_review_full",
+        "n": 1262
+      },
+      {
+        "language": "en",
+        "source": "https://huggingface.co/datasets/ccerpas/sentiment-banking-1",
+        "n": 305
+      },
+      {
+        "language": "en",
+        "source": "https://huggingface.co/datasets/jniimi/tripadvisor-review-rating",
+        "n": 1295
+      },
+      {
+        "language": "en",
+        "source": "https://huggingface.co/datasets/mteb/amazon_reviews_multi",
+        "n": 1007
+      },
+      {
+        "language": "en",
+        "source": "https://huggingface.co/datasets/sabulaban/sentiment",
+        "n": 563
+      },
+      {
+        "language": "en",
+        "source": "https://huggingface.co/datasets/tyqiangz/multilingual-sentiments",
+        "n": 11
+      },
+      {
+        "language": "en",
+        "source": "https://www.kaggle.com/competitions/sentiment-analysis-company-reviews/data?select=train.csv",
+        "n": 535
+      },
+      {
+        "language": "en",
+        "source": "https://www.kaggle.com/datasets/ashishkumarak/chatgpt-reviews-daily-updated",
+        "n": 566
+      },
+      {
+        "language": "en",
+        "source": "https://www.kaggle.com/datasets/ashishkumarak/play-store-reviews-facebook",
+        "n": 551
+      },
+      {
+        "language": "en",
+        "source": "https://www.kaggle.com/datasets/bwandowando/grab-app-reviews-from-google-store",
+        "n": 559
+      },
+      {
+        "language": "en",
+        "source": "https://www.kaggle.com/datasets/choonkhonng/malaysia-restaurant-review-datasets",
+        "n": 1231
+      },
+      {
+        "language": "en",
+        "source": "https://www.kaggle.com/datasets/kanchana1990/singapore-airlines-reviews",
+        "n": 434
+      },
+      {
+        "language": "en",
+        "source": "https://www.kaggle.com/datasets/khushipitroda/airline-reviews",
+        "n": 550
+      },
+      {
+        "language": "en",
+        "source": "https://www.kaggle.com/datasets/mfaaris/spotify-app-reviews-2022",
+        "n": 552
+      },
+      {
+        "language": "en",
+        "source": "semeval2017_en_tweeteval",
+        "n": 1280
+      }
+    ]
+  },
+  "all_clean_by_split_language_label": [
+    {
+      "split": "test",
+      "language": "ar",
+      "label": "negative",
+      "n": 10751
+    },
+    {
+      "split": "test",
+      "language": "ar",
+      "label": "neutral",
+      "n": 8741
+    },
+    {
+      "split": "test",
+      "language": "ar",
+      "label": "positive",
+      "n": 11184
+    },
+    {
+      "split": "test",
+      "language": "en",
+      "label": "negative",
+      "n": 48495
+    },
+    {
+      "split": "test",
+      "language": "en",
+      "label": "neutral",
+      "n": 29626
+    },
+    {
+      "split": "test",
+      "language": "en",
+      "label": "positive",
+      "n": 42222
+    },
+    {
+      "split": "train",
+      "language": "ar",
+      "label": "negative",
+      "n": 76122
+    },
+    {
+      "split": "train",
+      "language": "ar",
+      "label": "neutral",
+      "n": 66732
+    },
+    {
+      "split": "train",
+      "language": "ar",
+      "label": "positive",
+      "n": 88261
+    },
+    {
+      "split": "train",
+      "language": "en",
+      "label": "negative",
+      "n": 361138
+    },
+    {
+      "split": "train",
+      "language": "en",
+      "label": "neutral",
+      "n": 209762
+    },
+    {
+      "split": "train",
+      "language": "en",
+      "label": "positive",
+      "n": 335431
+    },
+    {
+      "split": "validation",
+      "language": "ar",
+      "label": "negative",
+      "n": 10475
+    },
+    {
+      "split": "validation",
+      "language": "ar",
+      "label": "neutral",
+      "n": 8511
+    },
+    {
+      "split": "validation",
+      "language": "ar",
+      "label": "positive",
+      "n": 11313
+    },
+    {
+      "split": "validation",
+      "language": "en",
+      "label": "negative",
+      "n": 44780
+    },
+    {
+      "split": "validation",
+      "language": "en",
+      "label": "neutral",
+      "n": 24395
+    },
+    {
+      "split": "validation",
+      "language": "en",
+      "label": "positive",
+      "n": 40691
+    }
+  ],
+  "validation_test_by_split_language_dataset": [
+    {
+      "split": "test",
+      "language": "ar",
+      "dataset": "hard",
+      "n": 9295
+    },
+    {
+      "split": "test",
+      "language": "ar",
+      "dataset": "mls",
+      "n": 20526
+    },
+    {
+      "split": "test",
+      "language": "ar",
+      "dataset": "semeval2017",
+      "n": 855
+    },
+    {
+      "split": "test",
+      "language": "en",
+      "dataset": "mls",
+      "n": 108093
+    },
+    {
+      "split": "test",
+      "language": "en",
+      "dataset": "semeval2017",
+      "n": 12250
+    },
+    {
+      "split": "validation",
+      "language": "ar",
+      "dataset": "hard",
+      "n": 9725
+    },
+    {
+      "split": "validation",
+      "language": "ar",
+      "dataset": "mls",
+      "n": 20290
+    },
+    {
+      "split": "validation",
+      "language": "ar",
+      "dataset": "semeval2017",
+      "n": 284
+    },
+    {
+      "split": "validation",
+      "language": "en",
+      "dataset": "mls",
+      "n": 108020
+    },
+    {
+      "split": "validation",
+      "language": "en",
+      "dataset": "semeval2017",
+      "n": 1846
+    }
+  ],
+  "validation_test_by_split_language_domain": [
+    {
+      "split": "test",
+      "language": "ar",
+      "domain": "company reviews",
+      "n": 3212
+    },
+    {
+      "split": "test",
+      "language": "ar",
+      "domain": "hotel reviews",
+      "n": 9295
+    },
+    {
+      "split": "test",
+      "language": "ar",
+      "domain": "reviews (hotels, books, movies, products and a few airlines)",
+      "n": 9955
+    },
+    {
+      "split": "test",
+      "language": "ar",
+      "domain": "tweets",
+      "n": 8214
+    },
+    {
+      "split": "test",
+      "language": "en",
+      "domain": "GPT reviews",
+      "n": 2622
+    },
+    {
+      "split": "test",
+      "language": "en",
+      "domain": "airlines reviews",
+      "n": 2893
+    },
+    {
+      "split": "test",
+      "language": "en",
+      "domain": "amazon reviews",
+      "n": 12538
+    },
+    {
+      "split": "test",
+      "language": "en",
+      "domain": "app reviews",
+      "n": 14200
+    },
+    {
+      "split": "test",
+      "language": "en",
+      "domain": "banking reviews",
+      "n": 500
+    },
+    {
+      "split": "test",
+      "language": "en",
+      "domain": "company reviews",
+      "n": 5829
+    },
+    {
+      "split": "test",
+      "language": "en",
+      "domain": "hotel reviews",
+      "n": 19604
+    },
+    {
+      "split": "test",
+      "language": "en",
+      "domain": "places reviews",
+      "n": 38977
+    },
+    {
+      "split": "test",
+      "language": "en",
+      "domain": "restaurant reviews",
+      "n": 10717
+    },
+    {
+      "split": "test",
+      "language": "en",
+      "domain": "tweets",
+      "n": 12463
+    },
+    {
+      "split": "validation",
+      "language": "ar",
+      "domain": "company reviews",
+      "n": 3203
+    },
+    {
+      "split": "validation",
+      "language": "ar",
+      "domain": "hotel reviews",
+      "n": 9725
+    },
+    {
+      "split": "validation",
+      "language": "ar",
+      "domain": "reviews (hotels, books, movies, products and a few airlines)",
+      "n": 9815
+    },
+    {
+      "split": "validation",
+      "language": "ar",
+      "domain": "tweets",
+      "n": 7556
+    },
+    {
+      "split": "validation",
+      "language": "en",
+      "domain": "GPT reviews",
+      "n": 2580
+    },
+    {
+      "split": "validation",
+      "language": "en",
+      "domain": "airlines reviews",
+      "n": 2893
+    },
+    {
+      "split": "validation",
+      "language": "en",
+      "domain": "amazon reviews",
+      "n": 12829
+    },
+    {
+      "split": "validation",
+      "language": "en",
+      "domain": "app reviews",
+      "n": 14161
+    },
+    {
+      "split": "validation",
+      "language": "en",
+      "domain": "banking reviews",
+      "n": 499
+    },
+    {
+      "split": "validation",
+      "language": "en",
+      "domain": "company reviews",
+      "n": 5826
+    },
+    {
+      "split": "validation",
+      "language": "en",
+      "domain": "hotel reviews",
+      "n": 19523
+    },
+    {
+      "split": "validation",
+      "language": "en",
+      "domain": "places reviews",
+      "n": 38965
+    },
+    {
+      "split": "validation",
+      "language": "en",
+      "domain": "restaurant reviews",
+      "n": 10700
+    },
+    {
+      "split": "validation",
+      "language": "en",
+      "domain": "tweets",
+      "n": 1890
+    }
+  ],
+  "validation_test_by_split_language_source": [
+    {
+      "split": "test",
+      "language": "ar",
+      "source": "hard_balanced",
+      "n": 9295
+    },
+    {
+      "split": "test",
+      "language": "ar",
+      "source": "https://huggingface.co/datasets/tyqiangz/multilingual-sentiments",
+      "n": 245
+    },
+    {
+      "split": "test",
+      "language": "ar",
+      "source": "https://www.kaggle.com/competitions/arabic-sentiment-analysis-2021-kaust/data",
+      "n": 7114
+    },
+    {
+      "split": "test",
+      "language": "ar",
+      "source": "https://www.kaggle.com/datasets/abedkhooli/arabic-100k-reviews",
+      "n": 9955
+    },
+    {
+      "split": "test",
+      "language": "ar",
+      "source": "https://www.kaggle.com/datasets/fahdseddik/arabic-company-reviews",
+      "n": 3212
+    },
+    {
+      "split": "test",
+      "language": "ar",
+      "source": "semeval2017_ar_xlmt",
+      "n": 855
+    },
+    {
+      "split": "test",
+      "language": "en",
+      "source": "https://huggingface.co/datasets/Andyrasika/amazon-sentiment-dataset",
+      "n": 3998
+    },
+    {
+      "split": "test",
+      "language": "en",
+      "source": "https://huggingface.co/datasets/Gopalatius/google-play-review",
+      "n": 2607
+    },
+    {
+      "split": "test",
+      "language": "en",
+      "source": "https://huggingface.co/datasets/Yelp/yelp_review_full",
+      "n": 38977
+    },
+    {
+      "split": "test",
+      "language": "en",
+      "source": "https://huggingface.co/datasets/ccerpas/sentiment-banking-1",
+      "n": 500
+    },
+    {
+      "split": "test",
+      "language": "en",
+      "source": "https://huggingface.co/datasets/jniimi/tripadvisor-review-rating",
+      "n": 5506
+    },
+    {
+      "split": "test",
+      "language": "en",
+      "source": "https://huggingface.co/datasets/mteb/amazon_reviews_multi",
+      "n": 8540
+    },
+    {
+      "split": "test",
+      "language": "en",
+      "source": "https://huggingface.co/datasets/sabulaban/sentiment",
+      "n": 14098
+    },
+    {
+      "split": "test",
+      "language": "en",
+      "source": "https://huggingface.co/datasets/tyqiangz/multilingual-sentiments",
+      "n": 213
+    },
+    {
+      "split": "test",
+      "language": "en",
+      "source": "https://www.kaggle.com/competitions/sentiment-analysis-company-reviews/data?select=train.csv",
+      "n": 5829
+    },
+    {
+      "split": "test",
+      "language": "en",
+      "source": "https://www.kaggle.com/datasets/ashishkumarak/chatgpt-reviews-daily-updated",
+      "n": 2622
+    },
+    {
+      "split": "test",
+      "language": "en",
+      "source": "https://www.kaggle.com/datasets/ashishkumarak/play-store-reviews-facebook",
+      "n": 3733
+    },
+    {
+      "split": "test",
+      "language": "en",
+      "source": "https://www.kaggle.com/datasets/bwandowando/grab-app-reviews-from-google-store",
+      "n": 3863
+    },
+    {
+      "split": "test",
+      "language": "en",
+      "source": "https://www.kaggle.com/datasets/choonkhonng/malaysia-restaurant-review-datasets",
+      "n": 10717
+    },
+    {
+      "split": "test",
+      "language": "en",
+      "source": "https://www.kaggle.com/datasets/kanchana1990/singapore-airlines-reviews",
+      "n": 899
+    },
+    {
+      "split": "test",
+      "language": "en",
+      "source": "https://www.kaggle.com/datasets/khushipitroda/airline-reviews",
+      "n": 1994
+    },
+    {
+      "split": "test",
+      "language": "en",
+      "source": "https://www.kaggle.com/datasets/mfaaris/spotify-app-reviews-2022",
+      "n": 3997
+    },
+    {
+      "split": "test",
+      "language": "en",
+      "source": "semeval2017_en_tweeteval",
+      "n": 12250
+    },
+    {
+      "split": "validation",
+      "language": "ar",
+      "source": "hard_balanced",
+      "n": 9725
+    },
+    {
+      "split": "validation",
+      "language": "ar",
+      "source": "https://huggingface.co/datasets/tyqiangz/multilingual-sentiments",
+      "n": 172
+    },
+    {
+      "split": "validation",
+      "language": "ar",
+      "source": "https://www.kaggle.com/competitions/arabic-sentiment-analysis-2021-kaust/data",
+      "n": 7100
+    },
+    {
+      "split": "validation",
+      "language": "ar",
+      "source": "https://www.kaggle.com/datasets/abedkhooli/arabic-100k-reviews",
+      "n": 9815
+    },
+    {
+      "split": "validation",
+      "language": "ar",
+      "source": "https://www.kaggle.com/datasets/fahdseddik/arabic-company-reviews",
+      "n": 3203
+    },
+    {
+      "split": "validation",
+      "language": "ar",
+      "source": "semeval2017_ar_xlmt",
+      "n": 284
+    },
+    {
+      "split": "validation",
+      "language": "en",
+      "source": "https://huggingface.co/datasets/Andyrasika/amazon-sentiment-dataset",
+      "n": 3996
+    },
+    {
+      "split": "validation",
+      "language": "en",
+      "source": "https://huggingface.co/datasets/Gopalatius/google-play-review",
+      "n": 2607
+    },
+    {
+      "split": "validation",
+      "language": "en",
+      "source": "https://huggingface.co/datasets/Yelp/yelp_review_full",
+      "n": 38965
+    },
+    {
+      "split": "validation",
+      "language": "en",
+      "source": "https://huggingface.co/datasets/ccerpas/sentiment-banking-1",
+      "n": 499
+    },
+    {
+      "split": "validation",
+      "language": "en",
+      "source": "https://huggingface.co/datasets/jniimi/tripadvisor-review-rating",
+      "n": 5461
+    },
+    {
+      "split": "validation",
+      "language": "en",
+      "source": "https://huggingface.co/datasets/mteb/amazon_reviews_multi",
+      "n": 8833
+    },
+    {
+      "split": "validation",
+      "language": "en",
+      "source": "https://huggingface.co/datasets/sabulaban/sentiment",
+      "n": 14062
+    },
+    {
+      "split": "validation",
+      "language": "en",
+      "source": "https://huggingface.co/datasets/tyqiangz/multilingual-sentiments",
+      "n": 44
+    },
+    {
+      "split": "validation",
+      "language": "en",
+      "source": "https://www.kaggle.com/competitions/sentiment-analysis-company-reviews/data?select=train.csv",
+      "n": 5826
+    },
+    {
+      "split": "validation",
+      "language": "en",
+      "source": "https://www.kaggle.com/datasets/ashishkumarak/chatgpt-reviews-daily-updated",
+      "n": 2580
+    },
+    {
+      "split": "validation",
+      "language": "en",
+      "source": "https://www.kaggle.com/datasets/ashishkumarak/play-store-reviews-facebook",
+      "n": 3688
+    },
+    {
+      "split": "validation",
+      "language": "en",
+      "source": "https://www.kaggle.com/datasets/bwandowando/grab-app-reviews-from-google-store",
+      "n": 3870
+    },
+    {
+      "split": "validation",
+      "language": "en",
+      "source": "https://www.kaggle.com/datasets/choonkhonng/malaysia-restaurant-review-datasets",
+      "n": 10700
+    },
+    {
+      "split": "validation",
+      "language": "en",
+      "source": "https://www.kaggle.com/datasets/kanchana1990/singapore-airlines-reviews",
+      "n": 899
+    },
+    {
+      "split": "validation",
+      "language": "en",
+      "source": "https://www.kaggle.com/datasets/khushipitroda/airline-reviews",
+      "n": 1994
+    },
+    {
+      "split": "validation",
+      "language": "en",
+      "source": "https://www.kaggle.com/datasets/mfaaris/spotify-app-reviews-2022",
+      "n": 3996
+    },
+    {
+      "split": "validation",
+      "language": "en",
+      "source": "semeval2017_en_tweeteval",
+      "n": 1846
+    }
+  ]
+}

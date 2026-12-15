@@ -1,0 +1,333 @@
+﻿....................................................................s... [ 46%]
+.................F.F..........ss..........sssssssssssss........s...FFFFF [ 92%]
+FFFFFF..FFF                                                              [100%]
+================================== FAILURES ===================================
+_______________ test_dev_identity_mode_cannot_connect_accounts ________________
+
+client = <starlette.testclient.TestClient object at 0x000001F449C396A0>
+
+    def test_dev_identity_mode_cannot_connect_accounts(client):
+        r = client.post("/api/connections/meta/start")
+>       assert r.status_code in (400, 403)
+E       assert 401 in (400, 403)
+E        +  where 401 = <Response [401 Unauthorized]>.status_code
+
+tests\test_platform_integration.py:385: AssertionError
+__________________ test_meta_dialog_uses_config_id_when_set ___________________
+
+env = (<starlette.testclient.TestClient object at 0x000001F449C39590>, {'Authorization': 'Bearer eyJzdWIiOiAiaWJyIiwgImV4cCI...A84B0>, WindowsPath('C:/Users/ibrah/AppData/Local/Temp/pytest-of-ibrah/pytest-0/test_meta_dialog_uses_config_i0/p.db'))
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x000001F449D63D90>
+
+    def test_meta_dialog_uses_config_id_when_set(env, monkeypatch):
+        c, h, fake, svc, db = env
+        url = c.post("/api/connections/meta/start", headers=h).json()["data"]["authorization_url"]
+>       assert "scope=" in url and "config_id" not in url
+E       AssertionError: assert ('scope=' in 'https://www.facebook.com/v26.0/dialog/oauth?client_id=app1&redirect_uri=http%3A%2F%2Flocalhost%3A8000%2Fapi%2Fconnections%2Fmeta%2Fcallback&state=NkA81Fiy0S4zq7L3ER9qaxrCpyRk1i0xPh9YdKpt6gQ&response_type=code&config_id=1481390613505657')
+
+tests\test_platform_integration.py:407: AssertionError
+_________________ test_workflow_stops_at_approval_checkpoint __________________
+
+client = <starlette.testclient.TestClient object at 0x000001F449FD7AC0>
+
+    def test_workflow_stops_at_approval_checkpoint(client):
+>       d = create(client)
+            ^^^^^^^^^^^^^^
+
+tests\test_workflow_api.py:22: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+client = <starlette.testclient.TestClient object at 0x000001F449FD7AC0>
+brief = None, user = 'default'
+
+    def create(client, brief=None, user="default"):
+        r = client.post("/api/campaigns/create", json=brief or BRIEF, headers={"X-User-Id": user})
+>       assert r.status_code == 201, r.json()
+E       AssertionError: {'success': False, 'data': None, 'error': {'code': 'auth_required', 'message': 'Log in to use this endpoint', 'details': None}}
+E       assert 401 == 201
+E        +  where 401 = <Response [401 Unauthorized]>.status_code
+
+tests\test_workflow_api.py:12: AssertionError
+_______________ test_reject_all_ends_workflow_without_execution _______________
+
+client = <starlette.testclient.TestClient object at 0x000001F449F49E10>
+
+    def test_reject_all_ends_workflow_without_execution(client):
+>       d = create(client)
+            ^^^^^^^^^^^^^^
+
+tests\test_workflow_api.py:32: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+client = <starlette.testclient.TestClient object at 0x000001F449F49E10>
+brief = None, user = 'default'
+
+    def create(client, brief=None, user="default"):
+        r = client.post("/api/campaigns/create", json=brief or BRIEF, headers={"X-User-Id": user})
+>       assert r.status_code == 201, r.json()
+E       AssertionError: {'success': False, 'data': None, 'error': {'code': 'auth_required', 'message': 'Log in to use this endpoint', 'details': None}}
+E       assert 401 == 201
+E        +  where 401 = <Response [401 Unauthorized]>.status_code
+
+tests\test_workflow_api.py:12: AssertionError
+_______________________ test_regenerate_after_rejection _______________________
+
+client = <starlette.testclient.TestClient object at 0x000001F449FD7DF0>
+
+    def test_regenerate_after_rejection(client):
+>       cid = create(client)["campaign"]["id"]
+              ^^^^^^^^^^^^^^
+
+tests\test_workflow_api.py:42: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+client = <starlette.testclient.TestClient object at 0x000001F449FD7DF0>
+brief = None, user = 'default'
+
+    def create(client, brief=None, user="default"):
+        r = client.post("/api/campaigns/create", json=brief or BRIEF, headers={"X-User-Id": user})
+>       assert r.status_code == 201, r.json()
+E       AssertionError: {'success': False, 'data': None, 'error': {'code': 'auth_required', 'message': 'Log in to use this endpoint', 'details': None}}
+E       assert 401 == 201
+E        +  where 401 = <Response [401 Unauthorized]>.status_code
+
+tests\test_workflow_api.py:12: AssertionError
+_________________ test_cannot_approve_twice_or_analyze_early __________________
+
+client = <starlette.testclient.TestClient object at 0x000001F44A1B2F10>
+
+    def test_cannot_approve_twice_or_analyze_early(client):
+>       cid = create(client)["campaign"]["id"]
+              ^^^^^^^^^^^^^^
+
+tests\test_workflow_api.py:50: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+client = <starlette.testclient.TestClient object at 0x000001F44A1B2F10>
+brief = None, user = 'default'
+
+    def create(client, brief=None, user="default"):
+        r = client.post("/api/campaigns/create", json=brief or BRIEF, headers={"X-User-Id": user})
+>       assert r.status_code == 201, r.json()
+E       AssertionError: {'success': False, 'data': None, 'error': {'code': 'auth_required', 'message': 'Log in to use this endpoint', 'details': None}}
+E       assert 401 == 201
+E        +  where 401 = <Response [401 Unauthorized]>.status_code
+
+tests\test_workflow_api.py:12: AssertionError
+________________ test_unsupported_platform_returns_clear_error ________________
+
+client = <starlette.testclient.TestClient object at 0x000001F44B596030>
+
+    def test_unsupported_platform_returns_clear_error(client):
+        r = client.post("/api/campaigns/create", json={**BRIEF, "platform": "TikTok"})
+>       assert r.status_code == 422 and "not supported" in r.json()["error"]["message"].lower()
+E       assert (401 == 422)
+E        +  where 401 = <Response [401 Unauthorized]>.status_code
+
+tests\test_workflow_api.py:59: AssertionError
+____________________ test_validation_errors_are_structured ____________________
+
+client = <starlette.testclient.TestClient object at 0x000001F44B594F30>
+
+    def test_validation_errors_are_structured(client):
+        r = client.post("/api/campaigns/create", json={**BRIEF, "budget": -5})
+        body = r.json()
+>       assert r.status_code == 422 and body["error"]["code"] == "validation_error" and "budget" in body["error"]["message"]
+E       assert (401 == 422)
+E        +  where 401 = <Response [401 Unauthorized]>.status_code
+
+tests\test_workflow_api.py:65: AssertionError
+_____________________________ test_user_isolation _____________________________
+
+client = <starlette.testclient.TestClient object at 0x000001F44B4B5D00>
+
+    def test_user_isolation(client):
+>       cid = create(client, user="alice")["campaign"]["id"]
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests\test_workflow_api.py:69: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+client = <starlette.testclient.TestClient object at 0x000001F44B4B5D00>
+brief = None, user = 'alice'
+
+    def create(client, brief=None, user="default"):
+        r = client.post("/api/campaigns/create", json=brief or BRIEF, headers={"X-User-Id": user})
+>       assert r.status_code == 201, r.json()
+E       AssertionError: {'success': False, 'data': None, 'error': {'code': 'auth_required', 'message': 'Log in to use this endpoint', 'details': None}}
+E       assert 401 == 201
+E        +  where 401 = <Response [401 Unauthorized]>.status_code
+
+tests\test_workflow_api.py:12: AssertionError
+__________________________ test_edit_resets_approval __________________________
+
+client = <starlette.testclient.TestClient object at 0x000001F44B4B5480>
+
+    def test_edit_resets_approval(client):
+>       d = create(client)
+            ^^^^^^^^^^^^^^
+
+tests\test_workflow_api.py:76: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+client = <starlette.testclient.TestClient object at 0x000001F44B4B5480>
+brief = None, user = 'default'
+
+    def create(client, brief=None, user="default"):
+        r = client.post("/api/campaigns/create", json=brief or BRIEF, headers={"X-User-Id": user})
+>       assert r.status_code == 201, r.json()
+E       AssertionError: {'success': False, 'data': None, 'error': {'code': 'auth_required', 'message': 'Log in to use this endpoint', 'details': None}}
+E       assert 401 == 201
+E        +  where 401 = <Response [401 Unauthorized]>.status_code
+
+tests\test_workflow_api.py:12: AssertionError
+_________________ test_metrics_rules_follow_publishing_state __________________
+
+client = <starlette.testclient.TestClient object at 0x000001F44B4B5370>
+
+    def test_metrics_rules_follow_publishing_state(client):
+>       d = create(client)
+            ^^^^^^^^^^^^^^
+
+tests\test_workflow_api.py:83: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+client = <starlette.testclient.TestClient object at 0x000001F44B4B5370>
+brief = None, user = 'default'
+
+    def create(client, brief=None, user="default"):
+        r = client.post("/api/campaigns/create", json=brief or BRIEF, headers={"X-User-Id": user})
+>       assert r.status_code == 201, r.json()
+E       AssertionError: {'success': False, 'data': None, 'error': {'code': 'auth_required', 'message': 'Log in to use this endpoint', 'details': None}}
+E       assert 401 == 201
+E        +  where 401 = <Response [401 Unauthorized]>.status_code
+
+tests\test_workflow_api.py:12: AssertionError
+________________________ test_full_campaign_lifecycle _________________________
+
+client = <starlette.testclient.TestClient object at 0x000001F44B6C69C0>
+
+    def test_full_campaign_lifecycle(client):
+        # 1-4. create -> strategy -> content -> drafts saved
+>       d = create(client)
+            ^^^^^^^^^^^^^^
+
+tests\test_workflow_api.py:97: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+client = <starlette.testclient.TestClient object at 0x000001F44B6C69C0>
+brief = None, user = 'default'
+
+    def create(client, brief=None, user="default"):
+        r = client.post("/api/campaigns/create", json=brief or BRIEF, headers={"X-User-Id": user})
+>       assert r.status_code == 201, r.json()
+E       AssertionError: {'success': False, 'data': None, 'error': {'code': 'auth_required', 'message': 'Log in to use this endpoint', 'details': None}}
+E       assert 401 == 201
+E        +  where 401 = <Response [401 Unauthorized]>.status_code
+
+tests\test_workflow_api.py:12: AssertionError
+____________________ test_sentiment_unavailable_is_handled ____________________
+
+settings = Settings(app_env='development', database_path='C:\\Users\\ibrah\\AppData\\Local\\Temp\\pytest-of-ibrah\\pytest-0\\test...tagram_media_insight_metrics='reach=reach,impressions=views,shares=shares', social_http_timeout_seconds=20.0, extra={})
+
+    def test_sentiment_unavailable_is_handled(settings):
+        from fastapi.testclient import TestClient
+        from app.main import create_app
+        from app.orchestrator.service import MarketMindService
+        svc = MarketMindService(settings, sentiment=FakeSentiment(available=False))
+        with TestClient(create_app(svc)) as c:
+>           d = create(c)
+                ^^^^^^^^^
+
+tests\test_workflow_api.py:166: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+client = <starlette.testclient.TestClient object at 0x000001F44B6C58C0>
+brief = None, user = 'default'
+
+    def create(client, brief=None, user="default"):
+        r = client.post("/api/campaigns/create", json=brief or BRIEF, headers={"X-User-Id": user})
+>       assert r.status_code == 201, r.json()
+E       AssertionError: {'success': False, 'data': None, 'error': {'code': 'auth_required', 'message': 'Log in to use this endpoint', 'details': None}}
+E       assert 401 == 201
+E        +  where 401 = <Response [401 Unauthorized]>.status_code
+
+tests\test_workflow_api.py:12: AssertionError
+------------------------------ Captured log call ------------------------------
+WARNING  marketmind:main.py:150 Sentiment preload failed: weights missing (test)
+_____________________ test_platform_capabilities_exposed ______________________
+
+client = <starlette.testclient.TestClient object at 0x000001F44B68C160>
+
+    def test_platform_capabilities_exposed(client):
+>       caps = client.get("/api/system/status").json()["data"]["platforms"]
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       TypeError: 'NoneType' object is not subscriptable
+
+tests\test_workflow_api.py:205: TypeError
+__________ test_uncertain_sentiment_blocks_sentiment_recommendations __________
+
+settings = Settings(app_env='development', database_path='C:\\Users\\ibrah\\AppData\\Local\\Temp\\pytest-of-ibrah\\pytest-0\\test...tagram_media_insight_metrics='reach=reach,impressions=views,shares=shares', social_http_timeout_seconds=20.0, extra={})
+
+    def test_uncertain_sentiment_blocks_sentiment_recommendations(settings):
+        from fastapi.testclient import TestClient
+        from app.main import create_app
+        from app.orchestrator.service import MarketMindService
+        svc = MarketMindService(settings, sentiment=FakeSentiment(confident=False))
+        with TestClient(create_app(svc)) as c:
+>           cid = create(c)["campaign"]["id"]
+                  ^^^^^^^^^
+
+tests\test_workflow_api.py:215: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+client = <starlette.testclient.TestClient object at 0x000001F44B68C380>
+brief = None, user = 'default'
+
+    def create(client, brief=None, user="default"):
+        r = client.post("/api/campaigns/create", json=brief or BRIEF, headers={"X-User-Id": user})
+>       assert r.status_code == 201, r.json()
+E       AssertionError: {'success': False, 'data': None, 'error': {'code': 'auth_required', 'message': 'Log in to use this endpoint', 'details': None}}
+E       assert 401 == 201
+E        +  where 401 = <Response [401 Unauthorized]>.status_code
+
+tests\test_workflow_api.py:12: AssertionError
+___________________ test_duplicate_scheduling_is_idempotent ___________________
+
+client = <starlette.testclient.TestClient object at 0x000001F44B68CD10>
+
+    def test_duplicate_scheduling_is_idempotent(client):
+>       d = create(client)
+            ^^^^^^^^^^^^^^
+
+tests\test_workflow_api.py:227: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+client = <starlette.testclient.TestClient object at 0x000001F44B68CD10>
+brief = None, user = 'default'
+
+    def create(client, brief=None, user="default"):
+        r = client.post("/api/campaigns/create", json=brief or BRIEF, headers={"X-User-Id": user})
+>       assert r.status_code == 201, r.json()
+E       AssertionError: {'success': False, 'data': None, 'error': {'code': 'auth_required', 'message': 'Log in to use this endpoint', 'details': None}}
+E       assert 401 == 201
+E        +  where 401 = <Response [401 Unauthorized]>.status_code
+
+tests\test_workflow_api.py:12: AssertionError
+=========================== short test summary info ===========================
+FAILED tests/test_platform_integration.py::test_dev_identity_mode_cannot_connect_accounts
+FAILED tests/test_platform_integration.py::test_meta_dialog_uses_config_id_when_set
+FAILED tests/test_workflow_api.py::test_workflow_stops_at_approval_checkpoint
+FAILED tests/test_workflow_api.py::test_reject_all_ends_workflow_without_execution
+FAILED tests/test_workflow_api.py::test_regenerate_after_rejection - Assertio...
+FAILED tests/test_workflow_api.py::test_cannot_approve_twice_or_analyze_early
+FAILED tests/test_workflow_api.py::test_unsupported_platform_returns_clear_error
+FAILED tests/test_workflow_api.py::test_validation_errors_are_structured - as...
+FAILED tests/test_workflow_api.py::test_user_isolation - AssertionError: {'su...
+FAILED tests/test_workflow_api.py::test_edit_resets_approval - AssertionError...
+FAILED tests/test_workflow_api.py::test_metrics_rules_follow_publishing_state
+FAILED tests/test_workflow_api.py::test_full_campaign_lifecycle - AssertionEr...
+FAILED tests/test_workflow_api.py::test_sentiment_unavailable_is_handled - As...
+FAILED tests/test_workflow_api.py::test_platform_capabilities_exposed - TypeE...
+FAILED tests/test_workflow_api.py::test_uncertain_sentiment_blocks_sentiment_recommendations
+FAILED tests/test_workflow_api.py::test_duplicate_scheduling_is_idempotent - ...
+16 failed, 122 passed, 17 skipped in 42.29s

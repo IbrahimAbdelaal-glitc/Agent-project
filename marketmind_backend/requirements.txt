@@ -1,0 +1,21 @@
+# MarketMind AI backend (tested with Python 3.13 on Linux; Windows should work with Python 3.11-3.13)
+fastapi>=0.115
+uvicorn[standard]>=0.30
+pydantic>=2.7
+httpx>=0.27
+cryptography>=42      # encrypts stored platform tokens (Fernet)
+langgraph>=1.0
+langgraph-checkpoint-sqlite>=2.0
+numpy>=1.26
+pandas>=2.2
+scikit-learn>=1.4
+gensim>=4.3.3          # GloVe vectors for the team's sentiment model
+torch>=2.2             # CPU build is enough: pip install torch --index-url https://download.pytorch.org/whl/cpu
+transformers>=5.0,<6     # sentiment v2 (XLM-R checkpoint saved with 5.24, verified with 5.24/5.25)
+tokenizers>=0.21
+sentencepiece>=0.2
+pyarrow>=15            # dataset preparation (parquet)
+pytest>=8.0
+
+# Optional: only for LLM_PROVIDER=transformers_local (team's Qwen2.5-1.5B notebook approach)
+# accelerate>=0.33

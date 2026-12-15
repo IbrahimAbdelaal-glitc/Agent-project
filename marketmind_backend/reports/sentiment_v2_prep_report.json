@@ -1,0 +1,675 @@
+{
+  "mls_raw_ar_en": 1728235,
+  "mls_domains_ar_en": {
+    "ar": {
+      "GPT reviews": 0,
+      "airlines reviews": 0,
+      "amazon reviews": 0,
+      "app reviews": 0,
+      "banking reviews": 0,
+      "books reviews": 0,
+      "company news": 0,
+      "company reviews": 33450,
+      "courses reviews": 0,
+      "emotion": 0,
+      "employee reviews": 0,
+      "finance": 0,
+      "finance news": 0,
+      "hotel reviews": 0,
+      "movie reviews": 0,
+      "places reviews": 0,
+      "products reviews, films reviews, wiki": 0,
+      "restaurant reviews": 0,
+      "reviews (hotels, books, movies, products and a few airlines)": 99651,
+      "tweets": 75274
+    },
+    "en": {
+      "GPT reviews": 27940,
+      "airlines reviews": 28939,
+      "amazon reviews": 125940,
+      "app reviews": 145748,
+      "banking reviews": 4999,
+      "books reviews": 11994,
+      "company news": 3832,
+      "company reviews": 58297,
+      "courses reviews": 8128,
+      "emotion": 100000,
+      "employee reviews": 997,
+      "finance": 34079,
+      "finance news": 1114,
+      "hotel reviews": 234169,
+      "movie reviews": 61881,
+      "places reviews": 389963,
+      "products reviews, films reviews, wiki": 170715,
+      "restaurant reviews": 108092,
+      "reviews (hotels, books, movies, products and a few airlines)": 0,
+      "tweets": 3033
+    }
+  },
+  "mls_sources_ar_en": {
+    "ar": {
+      "https://huggingface.co/datasets/Andyrasika/amazon-sentiment-dataset": 0,
+      "https://huggingface.co/datasets/FinanceInc/auditor_sentiment": 0,
+      "https://huggingface.co/datasets/Gopalatius/google-play-review": 0,
+      "https://huggingface.co/datasets/MAPAi/Inflation_News_Sentiment_Analysis": 0,
+      "https://huggingface.co/datasets/RobertoMCA97/financial_sentiment_analysis_train_compilation_v2": 0,
+      "https://huggingface.co/datasets/Yelp/yelp_review_full": 0,
+      "https://huggingface.co/datasets/ccerpas/sentiment-banking-1": 0,
+      "https://huggingface.co/datasets/chillies/course-review-multilabel-sentiment-analysis": 0,
+      "https://huggingface.co/datasets/dair-ai/emotion": 0,
+      "https://huggingface.co/datasets/jniimi/tripadvisor-review-rating": 0,
+      "https://huggingface.co/datasets/mteb/amazon_reviews_multi": 0,
+      "https://huggingface.co/datasets/sabulaban/sentiment": 0,
+      "https://huggingface.co/datasets/scholl99/finance_sentiment_analysis_v0": 0,
+      "https://huggingface.co/datasets/scikit-learn/imdb": 0,
+      "https://huggingface.co/datasets/syedkhalid076/Sentiment-Analysis": 0,
+      "https://huggingface.co/datasets/torileatherman/sentiment_analysis_training": 0,
+      "https://huggingface.co/datasets/tyqiangz/multilingual-sentiments": 3029,
+      "https://huggingface.co/datasets/winvoker/turkish-sentiment-analysis-dataset": 0,
+      "https://www.kaggle.com/code/meetnagadia/amazon-kindle-book-sentiment-analysis/input": 0,
+      "https://www.kaggle.com/competitions/arabic-sentiment-analysis-2021-kaust/data": 72245,
+      "https://www.kaggle.com/competitions/sentiment-analysis-company-reviews/data?select=train.csv": 0,
+      "https://www.kaggle.com/datasets/abedkhooli/arabic-100k-reviews": 99651,
+      "https://www.kaggle.com/datasets/ashishkumarak/chatgpt-reviews-daily-updated": 0,
+      "https://www.kaggle.com/datasets/ashishkumarak/play-store-reviews-facebook": 0,
+      "https://www.kaggle.com/datasets/bwandowando/grab-app-reviews-from-google-store": 0,
+      "https://www.kaggle.com/datasets/choonkhonng/malaysia-restaurant-review-datasets": 0,
+      "https://www.kaggle.com/datasets/fahdseddik/arabic-company-reviews": 33450,
+      "https://www.kaggle.com/datasets/fiodarryzhykau/employee-review": 0,
+      "https://www.kaggle.com/datasets/kanchana1990/singapore-airlines-reviews": 0,
+      "https://www.kaggle.com/datasets/khushipitroda/airline-reviews": 0,
+      "https://www.kaggle.com/datasets/mfaaris/spotify-app-reviews-2022": 0
+    },
+    "en": {
+      "https://huggingface.co/datasets/Andyrasika/amazon-sentiment-dataset": 39978,
+      "https://huggingface.co/datasets/FinanceInc/auditor_sentiment": 629,
+      "https://huggingface.co/datasets/Gopalatius/google-play-review": 26107,
+      "https://huggingface.co/datasets/MAPAi/Inflation_News_Sentiment_Analysis": 1114,
+      "https://huggingface.co/datasets/RobertoMCA97/financial_sentiment_analysis_train_compilation_v2": 27617,
+      "https://huggingface.co/datasets/Yelp/yelp_review_full": 389963,
+      "https://huggingface.co/datasets/ccerpas/sentiment-banking-1": 4999,
+      "https://huggingface.co/datasets/chillies/course-review-multilabel-sentiment-analysis": 8128,
+      "https://huggingface.co/datasets/dair-ai/emotion": 100000,
+      "https://huggingface.co/datasets/jniimi/tripadvisor-review-rating": 67041,
+      "https://huggingface.co/datasets/mteb/amazon_reviews_multi": 85962,
+      "https://huggingface.co/datasets/sabulaban/sentiment": 167128,
+      "https://huggingface.co/datasets/scholl99/finance_sentiment_analysis_v0": 5833,
+      "https://huggingface.co/datasets/scikit-learn/imdb": 49581,
+      "https://huggingface.co/datasets/syedkhalid076/Sentiment-Analysis": 12300,
+      "https://huggingface.co/datasets/torileatherman/sentiment_analysis_training": 3832,
+      "https://huggingface.co/datasets/tyqiangz/multilingual-sentiments": 3033,
+      "https://huggingface.co/datasets/winvoker/turkish-sentiment-analysis-dataset": 170715,
+      "https://www.kaggle.com/code/meetnagadia/amazon-kindle-book-sentiment-analysis/input": 11994,
+      "https://www.kaggle.com/competitions/arabic-sentiment-analysis-2021-kaust/data": 0,
+      "https://www.kaggle.com/competitions/sentiment-analysis-company-reviews/data?select=train.csv": 58297,
+      "https://www.kaggle.com/datasets/abedkhooli/arabic-100k-reviews": 0,
+      "https://www.kaggle.com/datasets/ashishkumarak/chatgpt-reviews-daily-updated": 27940,
+      "https://www.kaggle.com/datasets/ashishkumarak/play-store-reviews-facebook": 39832,
+      "https://www.kaggle.com/datasets/bwandowando/grab-app-reviews-from-google-store": 39814,
+      "https://www.kaggle.com/datasets/choonkhonng/malaysia-restaurant-review-datasets": 108092,
+      "https://www.kaggle.com/datasets/fahdseddik/arabic-company-reviews": 0,
+      "https://www.kaggle.com/datasets/fiodarryzhykau/employee-review": 997,
+      "https://www.kaggle.com/datasets/kanchana1990/singapore-airlines-reviews": 8991,
+      "https://www.kaggle.com/datasets/khushipitroda/airline-reviews": 19948,
+      "https://www.kaggle.com/datasets/mfaaris/spotify-app-reviews-2022": 39995
+    }
+  },
+  "mls_dropped_irrelevant_domains": [
+    {
+      "language": "en",
+      "domain": "books reviews",
+      "n": 11994
+    },
+    {
+      "language": "en",
+      "domain": "company news",
+      "n": 3832
+    },
+    {
+      "language": "en",
+      "domain": "courses reviews",
+      "n": 8128
+    },
+    {
+      "language": "en",
+      "domain": "emotion",
+      "n": 100000
+    },
+    {
+      "language": "en",
+      "domain": "employee reviews",
+      "n": 997
+    },
+    {
+      "language": "en",
+      "domain": "finance",
+      "n": 34079
+    },
+    {
+      "language": "en",
+      "domain": "finance news",
+      "n": 1114
+    },
+    {
+      "language": "en",
+      "domain": "movie reviews",
+      "n": 61881
+    },
+    {
+      "language": "en",
+      "domain": "products reviews, films reviews, wiki",
+      "n": 170715
+    }
+  ],
+  "loaded": [
+    {
+      "dataset": "hard",
+      "language": "ar",
+      "n": 105698
+    },
+    {
+      "dataset": "mls",
+      "language": "ar",
+      "n": 208375
+    },
+    {
+      "dataset": "mls",
+      "language": "en",
+      "n": 1127120
+    },
+    {
+      "dataset": "semeval2017",
+      "language": "ar",
+      "n": 3033
+    },
+    {
+      "dataset": "semeval2017",
+      "language": "en",
+      "n": 59899
+    }
+  ],
+  "invalid_labels_removed": 0,
+  "empty_or_too_short_removed": 127,
+  "language_mismatch_removed": [
+    {
+      "dataset": "hard",
+      "language": "ar",
+      "n": 498
+    },
+    {
+      "dataset": "mls",
+      "language": "ar",
+      "n": 701
+    },
+    {
+      "dataset": "mls",
+      "language": "en",
+      "n": 2628
+    },
+    {
+      "dataset": "semeval2017",
+      "language": "ar",
+      "n": 53
+    },
+    {
+      "dataset": "semeval2017",
+      "language": "en",
+      "n": 6
+    }
+  ],
+  "conflicting_label_rows_removed": 43355,
+  "conflicting_removed_by_dataset_split_language": [
+    {
+      "dataset": "hard",
+      "orig_split": NaN,
+      "language": "ar",
+      "n": 133
+    },
+    {
+      "dataset": "mls",
+      "orig_split": "test",
+      "language": "ar",
+      "n": 134
+    },
+    {
+      "dataset": "mls",
+      "orig_split": "test",
+      "language": "en",
+      "n": 4152
+    },
+    {
+      "dataset": "mls",
+      "orig_split": "train",
+      "language": "ar",
+      "n": 1031
+    },
+    {
+      "dataset": "mls",
+      "orig_split": "train",
+      "language": "en",
+      "n": 33440
+    },
+    {
+      "dataset": "mls",
+      "orig_split": "validation",
+      "language": "ar",
+      "n": 129
+    },
+    {
+      "dataset": "mls",
+      "orig_split": "validation",
+      "language": "en",
+      "n": 4250
+    },
+    {
+      "dataset": "semeval2017",
+      "orig_split": "test",
+      "language": "en",
+      "n": 21
+    },
+    {
+      "dataset": "semeval2017",
+      "orig_split": "train",
+      "language": "ar",
+      "n": 2
+    },
+    {
+      "dataset": "semeval2017",
+      "orig_split": "train",
+      "language": "en",
+      "n": 62
+    },
+    {
+      "dataset": "semeval2017",
+      "orig_split": "validation",
+      "language": "en",
+      "n": 1
+    }
+  ],
+  "conflicting_label_groups": 19870,
+  "duplicates_removed_by_dataset_split_language": [
+    {
+      "dataset": "hard",
+      "orig_split": "test",
+      "language": "ar",
+      "n": 206
+    },
+    {
+      "dataset": "hard",
+      "orig_split": "train",
+      "language": "ar",
+      "n": 14198
+    },
+    {
+      "dataset": "hard",
+      "orig_split": "validation",
+      "language": "ar",
+      "n": 437
+    },
+    {
+      "dataset": "mls",
+      "orig_split": "test",
+      "language": "ar",
+      "n": 136
+    },
+    {
+      "dataset": "mls",
+      "orig_split": "test",
+      "language": "en",
+      "n": 143
+    },
+    {
+      "dataset": "mls",
+      "orig_split": "train",
+      "language": "ar",
+      "n": 6535
+    },
+    {
+      "dataset": "mls",
+      "orig_split": "train",
+      "language": "en",
+      "n": 4943
+    },
+    {
+      "dataset": "mls",
+      "orig_split": "validation",
+      "language": "ar",
+      "n": 342
+    },
+    {
+      "dataset": "mls",
+      "orig_split": "validation",
+      "language": "en",
+      "n": 378
+    },
+    {
+      "dataset": "semeval2017",
+      "orig_split": "test",
+      "language": "ar",
+      "n": 1
+    },
+    {
+      "dataset": "semeval2017",
+      "orig_split": "test",
+      "language": "en",
+      "n": 7
+    },
+    {
+      "dataset": "semeval2017",
+      "orig_split": "train",
+      "language": "ar",
+      "n": 387
+    },
+    {
+      "dataset": "semeval2017",
+      "orig_split": "train",
+      "language": "en",
+      "n": 228
+    },
+    {
+      "dataset": "semeval2017",
+      "orig_split": "validation",
+      "language": "ar",
+      "n": 33
+    },
+    {
+      "dataset": "semeval2017",
+      "orig_split": "validation",
+      "language": "en",
+      "n": 153
+    }
+  ],
+  "leakage_audit": {
+    "near_duplicate_groups_in_more_than_one_split": 0,
+    "exact_text_keys_in_more_than_one_split": 0,
+    "hard_hotels_in_more_than_one_split": 0,
+    "rule": "one row per near-duplicate group across ALL datasets/splits; test copy preferred"
+  },
+  "hard_label_check": {
+    "labels": [
+      "negative",
+      "positive"
+    ],
+    "label_scheme": [
+      "binary"
+    ],
+    "neutral_rows": 0
+  },
+  "exact_duplicates": 25264,
+  "duplicates_removed_total_exact_plus_near": 28127,
+  "final_rows": 1428630,
+  "class_distribution": [
+    {
+      "split": "test",
+      "language": "ar",
+      "label": "negative",
+      "n": 10751
+    },
+    {
+      "split": "test",
+      "language": "ar",
+      "label": "neutral",
+      "n": 8741
+    },
+    {
+      "split": "test",
+      "language": "ar",
+      "label": "positive",
+      "n": 11184
+    },
+    {
+      "split": "test",
+      "language": "en",
+      "label": "negative",
+      "n": 48495
+    },
+    {
+      "split": "test",
+      "language": "en",
+      "label": "neutral",
+      "n": 29626
+    },
+    {
+      "split": "test",
+      "language": "en",
+      "label": "positive",
+      "n": 42222
+    },
+    {
+      "split": "train",
+      "language": "ar",
+      "label": "negative",
+      "n": 76122
+    },
+    {
+      "split": "train",
+      "language": "ar",
+      "label": "neutral",
+      "n": 66732
+    },
+    {
+      "split": "train",
+      "language": "ar",
+      "label": "positive",
+      "n": 88261
+    },
+    {
+      "split": "train",
+      "language": "en",
+      "label": "negative",
+      "n": 361138
+    },
+    {
+      "split": "train",
+      "language": "en",
+      "label": "neutral",
+      "n": 209762
+    },
+    {
+      "split": "train",
+      "language": "en",
+      "label": "positive",
+      "n": 335431
+    },
+    {
+      "split": "validation",
+      "language": "ar",
+      "label": "negative",
+      "n": 10475
+    },
+    {
+      "split": "validation",
+      "language": "ar",
+      "label": "neutral",
+      "n": 8511
+    },
+    {
+      "split": "validation",
+      "language": "ar",
+      "label": "positive",
+      "n": 11313
+    },
+    {
+      "split": "validation",
+      "language": "en",
+      "label": "negative",
+      "n": 44780
+    },
+    {
+      "split": "validation",
+      "language": "en",
+      "label": "neutral",
+      "n": 24395
+    },
+    {
+      "split": "validation",
+      "language": "en",
+      "label": "positive",
+      "n": 40691
+    }
+  ],
+  "dataset_distribution": [
+    {
+      "split": "test",
+      "dataset": "hard",
+      "language": "ar",
+      "n": 9295
+    },
+    {
+      "split": "test",
+      "dataset": "mls",
+      "language": "ar",
+      "n": 20526
+    },
+    {
+      "split": "test",
+      "dataset": "mls",
+      "language": "en",
+      "n": 108093
+    },
+    {
+      "split": "test",
+      "dataset": "semeval2017",
+      "language": "ar",
+      "n": 855
+    },
+    {
+      "split": "test",
+      "dataset": "semeval2017",
+      "language": "en",
+      "n": 12250
+    },
+    {
+      "split": "train",
+      "dataset": "hard",
+      "language": "ar",
+      "n": 71191
+    },
+    {
+      "split": "train",
+      "dataset": "mls",
+      "language": "ar",
+      "n": 158506
+    },
+    {
+      "split": "train",
+      "dataset": "mls",
+      "language": "en",
+      "n": 861006
+    },
+    {
+      "split": "train",
+      "dataset": "semeval2017",
+      "language": "ar",
+      "n": 1418
+    },
+    {
+      "split": "train",
+      "dataset": "semeval2017",
+      "language": "en",
+      "n": 45325
+    },
+    {
+      "split": "validation",
+      "dataset": "hard",
+      "language": "ar",
+      "n": 9725
+    },
+    {
+      "split": "validation",
+      "dataset": "mls",
+      "language": "ar",
+      "n": 20290
+    },
+    {
+      "split": "validation",
+      "dataset": "mls",
+      "language": "en",
+      "n": 108020
+    },
+    {
+      "split": "validation",
+      "dataset": "semeval2017",
+      "language": "ar",
+      "n": 284
+    },
+    {
+      "split": "validation",
+      "dataset": "semeval2017",
+      "language": "en",
+      "n": 1846
+    }
+  ],
+  "domain_distribution": [
+    {
+      "language": "ar",
+      "domain": "company reviews",
+      "n": 31480
+    },
+    {
+      "language": "ar",
+      "domain": "hotel reviews",
+      "n": 90211
+    },
+    {
+      "language": "ar",
+      "domain": "reviews (hotels, books, movies, products and a few airlines)",
+      "n": 97165
+    },
+    {
+      "language": "ar",
+      "domain": "tweets",
+      "n": 73234
+    },
+    {
+      "language": "en",
+      "domain": "GPT reviews",
+      "n": 25811
+    },
+    {
+      "language": "en",
+      "domain": "airlines reviews",
+      "n": 28918
+    },
+    {
+      "language": "en",
+      "domain": "amazon reviews",
+      "n": 125885
+    },
+    {
+      "language": "en",
+      "domain": "app reviews",
+      "n": 140803
+    },
+    {
+      "language": "en",
+      "domain": "banking reviews",
+      "n": 4992
+    },
+    {
+      "language": "en",
+      "domain": "company reviews",
+      "n": 58259
+    },
+    {
+      "language": "en",
+      "domain": "hotel reviews",
+      "n": 195814
+    },
+    {
+      "language": "en",
+      "domain": "places reviews",
+      "n": 389606
+    },
+    {
+      "language": "en",
+      "domain": "restaurant reviews",
+      "n": 106675
+    },
+    {
+      "language": "en",
+      "domain": "tweets",
+      "n": 59777
+    }
+  ]
+}

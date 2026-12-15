@@ -1,0 +1,2762 @@
+{
+  "model": "FacebookAI/xlm-roberta-base fine-tuned for 3-class sentiment",
+  "base_model": "FacebookAI/xlm-roberta-base",
+  "labels": [
+    "negative",
+    "neutral",
+    "positive"
+  ],
+  "training_config_file": "training_config.json",
+  "train_size": 24000,
+  "selection_size": 3000,
+  "train_distribution": [
+    {
+      "language": "ar",
+      "dataset": "hard",
+      "label": "negative",
+      "n": 1000
+    },
+    {
+      "language": "ar",
+      "dataset": "hard",
+      "label": "positive",
+      "n": 1000
+    },
+    {
+      "language": "ar",
+      "dataset": "mls",
+      "label": "negative",
+      "n": 2849
+    },
+    {
+      "language": "ar",
+      "dataset": "mls",
+      "label": "neutral",
+      "n": 3757
+    },
+    {
+      "language": "ar",
+      "dataset": "mls",
+      "label": "positive",
+      "n": 2853
+    },
+    {
+      "language": "ar",
+      "dataset": "semeval2017",
+      "label": "negative",
+      "n": 151
+    },
+    {
+      "language": "ar",
+      "dataset": "semeval2017",
+      "label": "neutral",
+      "n": 243
+    },
+    {
+      "language": "ar",
+      "dataset": "semeval2017",
+      "label": "positive",
+      "n": 147
+    },
+    {
+      "language": "en",
+      "dataset": "mls",
+      "label": "negative",
+      "n": 3710
+    },
+    {
+      "language": "en",
+      "dataset": "mls",
+      "label": "neutral",
+      "n": 3295
+    },
+    {
+      "language": "en",
+      "dataset": "mls",
+      "label": "positive",
+      "n": 3715
+    },
+    {
+      "language": "en",
+      "dataset": "semeval2017",
+      "label": "negative",
+      "n": 290
+    },
+    {
+      "language": "en",
+      "dataset": "semeval2017",
+      "label": "neutral",
+      "n": 705
+    },
+    {
+      "language": "en",
+      "dataset": "semeval2017",
+      "label": "positive",
+      "n": 285
+    }
+  ],
+  "steps_run": 1200,
+  "best_step": 600,
+  "best_selection_macro_f1": 0.6873,
+  "eval_log": [
+    {
+      "step": 150,
+      "epoch": 0,
+      "train_loss": 0.6219,
+      "selection_macro_f1": 0.5934,
+      "elapsed_s": 35
+    },
+    {
+      "step": 300,
+      "epoch": 0,
+      "train_loss": 0.718,
+      "selection_macro_f1": 0.6131,
+      "elapsed_s": 76
+    },
+    {
+      "step": 450,
+      "epoch": 0,
+      "train_loss": 0.5685,
+      "selection_macro_f1": 0.668,
+      "elapsed_s": 119
+    },
+    {
+      "step": 600,
+      "epoch": 0,
+      "train_loss": 0.5758,
+      "selection_macro_f1": 0.6873,
+      "elapsed_s": 232
+    },
+    {
+      "step": 750,
+      "epoch": 0,
+      "train_loss": 0.6996,
+      "selection_macro_f1": 0.6631,
+      "elapsed_s": 320
+    },
+    {
+      "step": 900,
+      "epoch": 1,
+      "train_loss": 0.4832,
+      "selection_macro_f1": 0.6719,
+      "elapsed_s": 356
+    },
+    {
+      "step": 1050,
+      "epoch": 1,
+      "train_loss": 0.5728,
+      "selection_macro_f1": 0.6462,
+      "elapsed_s": 390
+    },
+    {
+      "step": 1200,
+      "epoch": 1,
+      "train_loss": 0.6126,
+      "selection_macro_f1": 0.6855,
+      "elapsed_s": 428
+    }
+  ],
+  "training_time_s": 428,
+  "calibration": {
+    "temperature": 1.2055,
+    "low_confidence_threshold": 0.5,
+    "ece_before": 0.0532,
+    "ece_after": 0.0164,
+    "coverage_at_threshold": 0.816,
+    "accuracy_at_threshold": 0.7422,
+    "fitted_on": "selection holdout from the train split (not validation, not test)"
+  },
+  "test_overall_3class": {
+    "n": 141724,
+    "accuracy": 0.6769,
+    "macro_precision": 0.6825,
+    "macro_recall": 0.675,
+    "macro_f1": 0.6735,
+    "per_class": {
+      "negative": {
+        "precision": 0.7862,
+        "recall": 0.6652,
+        "f1": 0.7207,
+        "support": 54575
+      },
+      "neutral": {
+        "precision": 0.4934,
+        "recall": 0.6439,
+        "f1": 0.5587,
+        "support": 38367
+      },
+      "positive": {
+        "precision": 0.768,
+        "recall": 0.7159,
+        "f1": 0.741,
+        "support": 48782
+      }
+    },
+    "confusion_matrix": {
+      "labels_true": [
+        "negative",
+        "neutral",
+        "positive"
+      ],
+      "labels_pred": [
+        "negative",
+        "neutral",
+        "positive"
+      ],
+      "rows_true_cols_pred": [
+        [
+          36306,
+          15015,
+          3254
+        ],
+        [
+          6364,
+          24705,
+          7298
+        ],
+        [
+          3507,
+          10353,
+          34922
+        ]
+      ]
+    }
+  },
+  "test_by_language_3class": {
+    "ar": {
+      "n": 21381,
+      "accuracy": 0.6747,
+      "macro_precision": 0.6759,
+      "macro_recall": 0.6847,
+      "macro_f1": 0.6776,
+      "per_class": {
+        "negative": {
+          "precision": 0.6246,
+          "recall": 0.7438,
+          "f1": 0.679,
+          "support": 6080
+        },
+        "neutral": {
+          "precision": 0.6858,
+          "recall": 0.5992,
+          "f1": 0.6396,
+          "support": 8741
+        },
+        "positive": {
+          "precision": 0.7174,
+          "recall": 0.7111,
+          "f1": 0.7142,
+          "support": 6560
+        }
+      },
+      "confusion_matrix": {
+        "labels_true": [
+          "negative",
+          "neutral",
+          "positive"
+        ],
+        "labels_pred": [
+          "negative",
+          "neutral",
+          "positive"
+        ],
+        "rows_true_cols_pred": [
+          [
+            4522,
+            1201,
+            357
+          ],
+          [
+            2022,
+            5238,
+            1481
+          ],
+          [
+            696,
+            1199,
+            4665
+          ]
+        ]
+      }
+    },
+    "en": {
+      "n": 120343,
+      "accuracy": 0.6773,
+      "macro_precision": 0.6838,
+      "macro_recall": 0.6764,
+      "macro_f1": 0.6709,
+      "per_class": {
+        "negative": {
+          "precision": 0.8163,
+          "recall": 0.6554,
+          "f1": 0.7271,
+          "support": 48495
+        },
+        "neutral": {
+          "precision": 0.4587,
+          "recall": 0.6571,
+          "f1": 0.5403,
+          "support": 29626
+        },
+        "positive": {
+          "precision": 0.7764,
+          "recall": 0.7166,
+          "f1": 0.7453,
+          "support": 42222
+        }
+      },
+      "confusion_matrix": {
+        "labels_true": [
+          "negative",
+          "neutral",
+          "positive"
+        ],
+        "labels_pred": [
+          "negative",
+          "neutral",
+          "positive"
+        ],
+        "rows_true_cols_pred": [
+          [
+            31784,
+            13814,
+            2897
+          ],
+          [
+            4342,
+            19467,
+            5817
+          ],
+          [
+            2811,
+            9154,
+            30257
+          ]
+        ]
+      }
+    }
+  },
+  "validation": {
+    "rows": 140165,
+    "overall_3class": {
+      "n": 130440,
+      "accuracy": 0.6816,
+      "macro_precision": 0.6894,
+      "macro_recall": 0.6814,
+      "macro_f1": 0.6766,
+      "per_class": {
+        "negative": {
+          "precision": 0.8027,
+          "recall": 0.6574,
+          "f1": 0.7228,
+          "support": 50546
+        },
+        "neutral": {
+          "precision": 0.4752,
+          "recall": 0.6732,
+          "f1": 0.5571,
+          "support": 32906
+        },
+        "positive": {
+          "precision": 0.7903,
+          "recall": 0.7136,
+          "f1": 0.75,
+          "support": 46988
+        }
+      },
+      "confusion_matrix": {
+        "labels_true": [
+          "negative",
+          "neutral",
+          "positive"
+        ],
+        "labels_pred": [
+          "negative",
+          "neutral",
+          "positive"
+        ],
+        "rows_true_cols_pred": [
+          [
+            33229,
+            14358,
+            2959
+          ],
+          [
+            4819,
+            22151,
+            5936
+          ],
+          [
+            3351,
+            10106,
+            33531
+          ]
+        ]
+      }
+    },
+    "by_language_3class": {
+      "ar": {
+        "n": 20574,
+        "accuracy": 0.6733,
+        "macro_precision": 0.6745,
+        "macro_recall": 0.6832,
+        "macro_f1": 0.6761,
+        "per_class": {
+          "negative": {
+            "precision": 0.6173,
+            "recall": 0.7418,
+            "f1": 0.6739,
+            "support": 5766
+          },
+          "neutral": {
+            "precision": 0.6882,
+            "recall": 0.6046,
+            "f1": 0.6437,
+            "support": 8511
+          },
+          "positive": {
+            "precision": 0.7179,
+            "recall": 0.7034,
+            "f1": 0.7106,
+            "support": 6297
+          }
+        },
+        "confusion_matrix": {
+          "labels_true": [
+            "negative",
+            "neutral",
+            "positive"
+          ],
+          "labels_pred": [
+            "negative",
+            "neutral",
+            "positive"
+          ],
+          "rows_true_cols_pred": [
+            [
+              4277,
+              1136,
+              353
+            ],
+            [
+              1978,
+              5146,
+              1387
+            ],
+            [
+              673,
+              1195,
+              4429
+            ]
+          ]
+        }
+      },
+      "en": {
+        "n": 109866,
+        "accuracy": 0.6832,
+        "macro_precision": 0.6923,
+        "macro_recall": 0.6863,
+        "macro_f1": 0.6741,
+        "per_class": {
+          "negative": {
+            "precision": 0.8399,
+            "recall": 0.6465,
+            "f1": 0.7306,
+            "support": 44780
+          },
+          "neutral": {
+            "precision": 0.4345,
+            "recall": 0.6971,
+            "f1": 0.5353,
+            "support": 24395
+          },
+          "positive": {
+            "precision": 0.8027,
+            "recall": 0.7152,
+            "f1": 0.7564,
+            "support": 40691
+          }
+        },
+        "confusion_matrix": {
+          "labels_true": [
+            "negative",
+            "neutral",
+            "positive"
+          ],
+          "labels_pred": [
+            "negative",
+            "neutral",
+            "positive"
+          ],
+          "rows_true_cols_pred": [
+            [
+              28952,
+              13222,
+              2606
+            ],
+            [
+              2841,
+              17005,
+              4549
+            ],
+            [
+              2678,
+              8911,
+              29102
+            ]
+          ]
+        }
+      }
+    },
+    "by_dataset_language": {
+      "hard/ar": {
+        "n": 9725,
+        "accuracy": 0.9311,
+        "macro_precision": 0.9341,
+        "macro_recall": 0.93,
+        "macro_f1": 0.931,
+        "per_class": {
+          "negative": {
+            "precision": 0.9612,
+            "recall": 0.8945,
+            "f1": 0.9266,
+            "support": 4709
+          },
+          "positive": {
+            "precision": 0.9069,
+            "recall": 0.9655,
+            "f1": 0.9353,
+            "support": 5016
+          }
+        },
+        "confusion_matrix": {
+          "labels_true": [
+            "negative",
+            "positive"
+          ],
+          "labels_pred": [
+            "negative",
+            "neutral",
+            "positive"
+          ],
+          "rows_true_cols_pred": [
+            [
+              4212,
+              0,
+              497
+            ],
+            [
+              170,
+              3,
+              4843
+            ]
+          ]
+        },
+        "neutral_predicted_share": 0.0003,
+        "note": "binary dataset (no neutral labels exist): scored on negative/positive only; a 'neutral' prediction counts as an error"
+      },
+      "mls/ar": {
+        "n": 20290,
+        "accuracy": 0.6746,
+        "macro_precision": 0.6758,
+        "macro_recall": 0.6849,
+        "macro_f1": 0.6774,
+        "per_class": {
+          "negative": {
+            "precision": 0.6174,
+            "recall": 0.7442,
+            "f1": 0.6749,
+            "support": 5673
+          },
+          "neutral": {
+            "precision": 0.6914,
+            "recall": 0.6045,
+            "f1": 0.645,
+            "support": 8414
+          },
+          "positive": {
+            "precision": 0.7185,
+            "recall": 0.7061,
+            "f1": 0.7123,
+            "support": 6203
+          }
+        },
+        "confusion_matrix": {
+          "labels_true": [
+            "negative",
+            "neutral",
+            "positive"
+          ],
+          "labels_pred": [
+            "negative",
+            "neutral",
+            "positive"
+          ],
+          "rows_true_cols_pred": [
+            [
+              4222,
+              1103,
+              348
+            ],
+            [
+              1960,
+              5086,
+              1368
+            ],
+            [
+              656,
+              1167,
+              4380
+            ]
+          ]
+        }
+      },
+      "mls/en": {
+        "n": 108020,
+        "accuracy": 0.684,
+        "macro_precision": 0.6923,
+        "macro_recall": 0.6872,
+        "macro_f1": 0.6741,
+        "per_class": {
+          "negative": {
+            "precision": 0.8441,
+            "recall": 0.6462,
+            "f1": 0.732,
+            "support": 44495
+          },
+          "neutral": {
+            "precision": 0.4302,
+            "recall": 0.697,
+            "f1": 0.532,
+            "support": 23589
+          },
+          "positive": {
+            "precision": 0.8027,
+            "recall": 0.7184,
+            "f1": 0.7582,
+            "support": 39936
+          }
+        },
+        "confusion_matrix": {
+          "labels_true": [
+            "negative",
+            "neutral",
+            "positive"
+          ],
+          "labels_pred": [
+            "negative",
+            "neutral",
+            "positive"
+          ],
+          "rows_true_cols_pred": [
+            [
+              28753,
+              13152,
+              2590
+            ],
+            [
+              2687,
+              16441,
+              4461
+            ],
+            [
+              2623,
+              8623,
+              28690
+            ]
+          ]
+        }
+      },
+      "semeval2017/ar": {
+        "n": 284,
+        "accuracy": 0.5775,
+        "macro_precision": 0.5927,
+        "macro_recall": 0.5771,
+        "macro_f1": 0.5795,
+        "per_class": {
+          "negative": {
+            "precision": 0.6111,
+            "recall": 0.5914,
+            "f1": 0.6011,
+            "support": 93
+          },
+          "neutral": {
+            "precision": 0.4959,
+            "recall": 0.6186,
+            "f1": 0.5505,
+            "support": 97
+          },
+          "positive": {
+            "precision": 0.6712,
+            "recall": 0.5213,
+            "f1": 0.5868,
+            "support": 94
+          }
+        },
+        "confusion_matrix": {
+          "labels_true": [
+            "negative",
+            "neutral",
+            "positive"
+          ],
+          "labels_pred": [
+            "negative",
+            "neutral",
+            "positive"
+          ],
+          "rows_true_cols_pred": [
+            [
+              55,
+              33,
+              5
+            ],
+            [
+              18,
+              60,
+              19
+            ],
+            [
+              17,
+              28,
+              49
+            ]
+          ]
+        }
+      },
+      "semeval2017/en": {
+        "n": 1846,
+        "accuracy": 0.6365,
+        "macro_precision": 0.6326,
+        "macro_recall": 0.6479,
+        "macro_f1": 0.6251,
+        "per_class": {
+          "negative": {
+            "precision": 0.4877,
+            "recall": 0.6982,
+            "f1": 0.5743,
+            "support": 285
+          },
+          "neutral": {
+            "precision": 0.6117,
+            "recall": 0.6998,
+            "f1": 0.6528,
+            "support": 806
+          },
+          "positive": {
+            "precision": 0.7984,
+            "recall": 0.5457,
+            "f1": 0.6483,
+            "support": 755
+          }
+        },
+        "confusion_matrix": {
+          "labels_true": [
+            "negative",
+            "neutral",
+            "positive"
+          ],
+          "labels_pred": [
+            "negative",
+            "neutral",
+            "positive"
+          ],
+          "rows_true_cols_pred": [
+            [
+              199,
+              70,
+              16
+            ],
+            [
+              154,
+              564,
+              88
+            ],
+            [
+              55,
+              288,
+              412
+            ]
+          ]
+        }
+      }
+    },
+    "by_language_domain": {
+      "ar/company reviews": {
+        "n": 3203,
+        "support": {
+          "negative": 1263,
+          "neutral": 170,
+          "positive": 1770
+        },
+        "accuracy": 0.7624,
+        "confusion_matrix": {
+          "labels_true": [
+            "negative",
+            "neutral",
+            "positive"
+          ],
+          "labels_pred": [
+            "negative",
+            "neutral",
+            "positive"
+          ],
+          "rows_true_cols_pred": [
+            [
+              1082,
+              103,
+              78
+            ],
+            [
+              75,
+              50,
+              45
+            ],
+            [
+              267,
+              193,
+              1310
+            ]
+          ]
+        },
+        "macro_f1": 0.6057,
+        "per_class": {
+          "negative": {
+            "precision": 0.7598,
+            "recall": 0.8567,
+            "f1": 0.8054,
+            "support": 1263
+          },
+          "neutral": {
+            "precision": 0.1445,
+            "recall": 0.2941,
+            "f1": 0.1938,
+            "support": 170
+          },
+          "positive": {
+            "precision": 0.9142,
+            "recall": 0.7401,
+            "f1": 0.818,
+            "support": 1770
+          }
+        },
+        "macro_f1_reported": true
+      },
+      "ar/reviews (hotels, books, movies, products and a few airlines)": {
+        "n": 9815,
+        "support": {
+          "negative": 3202,
+          "neutral": 3319,
+          "positive": 3294
+        },
+        "accuracy": 0.6423,
+        "confusion_matrix": {
+          "labels_true": [
+            "negative",
+            "neutral",
+            "positive"
+          ],
+          "labels_pred": [
+            "negative",
+            "neutral",
+            "positive"
+          ],
+          "rows_true_cols_pred": [
+            [
+              2203,
+              812,
+              187
+            ],
+            [
+              677,
+              1970,
+              672
+            ],
+            [
+              292,
+              871,
+              2131
+            ]
+          ]
+        },
+        "macro_f1": 0.6449,
+        "per_class": {
+          "negative": {
+            "precision": 0.6945,
+            "recall": 0.688,
+            "f1": 0.6912,
+            "support": 3202
+          },
+          "neutral": {
+            "precision": 0.5393,
+            "recall": 0.5936,
+            "f1": 0.5651,
+            "support": 3319
+          },
+          "positive": {
+            "precision": 0.7127,
+            "recall": 0.6469,
+            "f1": 0.6782,
+            "support": 3294
+          }
+        },
+        "macro_f1_reported": true
+      },
+      "ar/tweets": {
+        "n": 7556,
+        "support": {
+          "negative": 1301,
+          "neutral": 5022,
+          "positive": 1233
+        },
+        "accuracy": 0.6758,
+        "confusion_matrix": {
+          "labels_true": [
+            "negative",
+            "neutral",
+            "positive"
+          ],
+          "labels_pred": [
+            "negative",
+            "neutral",
+            "positive"
+          ],
+          "rows_true_cols_pred": [
+            [
+              992,
+              221,
+              88
+            ],
+            [
+              1226,
+              3126,
+              670
+            ],
+            [
+              114,
+              131,
+              988
+            ]
+          ]
+        },
+        "macro_f1": 0.6483,
+        "per_class": {
+          "negative": {
+            "precision": 0.4254,
+            "recall": 0.7625,
+            "f1": 0.5461,
+            "support": 1301
+          },
+          "neutral": {
+            "precision": 0.8988,
+            "recall": 0.6225,
+            "f1": 0.7355,
+            "support": 5022
+          },
+          "positive": {
+            "precision": 0.5659,
+            "recall": 0.8013,
+            "f1": 0.6633,
+            "support": 1233
+          }
+        },
+        "macro_f1_reported": true
+      },
+      "en/GPT reviews": {
+        "n": 2580,
+        "support": {
+          "negative": 1671,
+          "neutral": 0,
+          "positive": 909
+        },
+        "accuracy": 0.8578,
+        "confusion_matrix": {
+          "labels_true": [
+            "negative",
+            "neutral",
+            "positive"
+          ],
+          "labels_pred": [
+            "negative",
+            "neutral",
+            "positive"
+          ],
+          "rows_true_cols_pred": [
+            [
+              1384,
+              25,
+              262
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              71,
+              9,
+              829
+            ]
+          ]
+        },
+        "macro_f1": null,
+        "macro_f1_reported": false,
+        "per_class": {
+          "negative": {
+            "precision": 0.9512,
+            "recall": 0.8282,
+            "f1": 0.8855,
+            "support": 1671
+          },
+          "positive": {
+            "precision": 0.7599,
+            "recall": 0.912,
+            "f1": 0.829,
+            "support": 909
+          }
+        },
+        "limitation": "macro-F1 not reported: class(es) ['neutral'] have < 100 test rows; precision for a class can be lowered by predictions of classes absent here"
+      },
+      "en/airlines reviews": {
+        "n": 2893,
+        "support": {
+          "negative": 1682,
+          "neutral": 0,
+          "positive": 1211
+        },
+        "accuracy": 0.8745,
+        "confusion_matrix": {
+          "labels_true": [
+            "negative",
+            "neutral",
+            "positive"
+          ],
+          "labels_pred": [
+            "negative",
+            "neutral",
+            "positive"
+          ],
+          "rows_true_cols_pred": [
+            [
+              1391,
+              0,
+              291
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              58,
+              14,
+              1139
+            ]
+          ]
+        },
+        "macro_f1": null,
+        "macro_f1_reported": false,
+        "per_class": {
+          "negative": {
+            "precision": 0.96,
+            "recall": 0.827,
+            "f1": 0.8885,
+            "support": 1682
+          },
+          "positive": {
+            "precision": 0.7965,
+            "recall": 0.9405,
+            "f1": 0.8626,
+            "support": 1211
+          }
+        },
+        "limitation": "macro-F1 not reported: class(es) ['neutral'] have < 100 test rows; precision for a class can be lowered by predictions of classes absent here"
+      },
+      "en/amazon reviews": {
+        "n": 12829,
+        "support": {
+          "negative": 4318,
+          "neutral": 4181,
+          "positive": 4330
+        },
+        "accuracy": 0.6427,
+        "confusion_matrix": {
+          "labels_true": [
+            "negative",
+            "neutral",
+            "positive"
+          ],
+          "labels_pred": [
+            "negative",
+            "neutral",
+            "positive"
+          ],
+          "rows_true_cols_pred": [
+            [
+              2496,
+              1767,
+              55
+            ],
+            [
+              721,
+              3225,
+              235
+            ],
+            [
+              83,
+              1723,
+              2524
+            ]
+          ]
+        },
+        "macro_f1": 0.6513,
+        "per_class": {
+          "negative": {
+            "precision": 0.7564,
+            "recall": 0.578,
+            "f1": 0.6553,
+            "support": 4318
+          },
+          "neutral": {
+            "precision": 0.4803,
+            "recall": 0.7713,
+            "f1": 0.592,
+            "support": 4181
+          },
+          "positive": {
+            "precision": 0.8969,
+            "recall": 0.5829,
+            "f1": 0.7066,
+            "support": 4330
+          }
+        },
+        "macro_f1_reported": true
+      },
+      "en/app reviews": {
+        "n": 14161,
+        "support": {
+          "negative": 7083,
+          "neutral": 0,
+          "positive": 7078
+        },
+        "accuracy": 0.8629,
+        "confusion_matrix": {
+          "labels_true": [
+            "negative",
+            "neutral",
+            "positive"
+          ],
+          "labels_pred": [
+            "negative",
+            "neutral",
+            "positive"
+          ],
+          "rows_true_cols_pred": [
+            [
+              6509,
+              59,
+              515
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              1238,
+              129,
+              5711
+            ]
+          ]
+        },
+        "macro_f1": null,
+        "macro_f1_reported": false,
+        "per_class": {
+          "negative": {
+            "precision": 0.8402,
+            "recall": 0.919,
+            "f1": 0.8778,
+            "support": 7083
+          },
+          "positive": {
+            "precision": 0.9173,
+            "recall": 0.8069,
+            "f1": 0.8585,
+            "support": 7078
+          }
+        },
+        "limitation": "macro-F1 not reported: class(es) ['neutral'] have < 100 test rows; precision for a class can be lowered by predictions of classes absent here"
+      },
+      "en/banking reviews": {
+        "n": 499,
+        "support": {
+          "negative": 483,
+          "neutral": 0,
+          "positive": 16
+        },
+        "accuracy": 0.9579,
+        "confusion_matrix": {
+          "labels_true": [
+            "negative",
+            "neutral",
+            "positive"
+          ],
+          "labels_pred": [
+            "negative",
+            "neutral",
+            "positive"
+          ],
+          "rows_true_cols_pred": [
+            [
+              476,
+              0,
+              7
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              14,
+              0,
+              2
+            ]
+          ]
+        },
+        "macro_f1": null,
+        "macro_f1_reported": false,
+        "per_class": {
+          "negative": {
+            "precision": 0.9714,
+            "recall": 0.9855,
+            "f1": 0.9784,
+            "support": 483
+          },
+          "positive": {
+            "precision": 0.2222,
+            "recall": 0.125,
+            "f1": 0.16,
+            "support": 16
+          }
+        },
+        "limitation": "macro-F1 not reported: class(es) ['neutral', 'positive'] have < 100 test rows; precision for a class can be lowered by predictions of classes absent here",
+        "limitation_skew": "97% negative in train/test; no domain-level performance claim is made"
+      },
+      "en/company reviews": {
+        "n": 5826,
+        "support": {
+          "negative": 2029,
+          "neutral": 0,
+          "positive": 3797
+        },
+        "accuracy": 0.9473,
+        "confusion_matrix": {
+          "labels_true": [
+            "negative",
+            "neutral",
+            "positive"
+          ],
+          "labels_pred": [
+            "negative",
+            "neutral",
+            "positive"
+          ],
+          "rows_true_cols_pred": [
+            [
+              1992,
+              20,
+              17
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              169,
+              101,
+              3527
+            ]
+          ]
+        },
+        "macro_f1": null,
+        "macro_f1_reported": false,
+        "per_class": {
+          "negative": {
+            "precision": 0.9218,
+            "recall": 0.9818,
+            "f1": 0.9508,
+            "support": 2029
+          },
+          "positive": {
+            "precision": 0.9952,
+            "recall": 0.9289,
+            "f1": 0.9609,
+            "support": 3797
+          }
+        },
+        "limitation": "macro-F1 not reported: class(es) ['neutral'] have < 100 test rows; precision for a class can be lowered by predictions of classes absent here"
+      },
+      "en/hotel reviews": {
+        "n": 19523,
+        "support": {
+          "negative": 9160,
+          "neutral": 1729,
+          "positive": 8634
+        },
+        "accuracy": 0.6896,
+        "confusion_matrix": {
+          "labels_true": [
+            "negative",
+            "neutral",
+            "positive"
+          ],
+          "labels_pred": [
+            "negative",
+            "neutral",
+            "positive"
+          ],
+          "rows_true_cols_pred": [
+            [
+              5942,
+              2289,
+              929
+            ],
+            [
+              460,
+              910,
+              359
+            ],
+            [
+              485,
+              1537,
+              6612
+            ]
+          ]
+        },
+        "macro_f1": 0.6073,
+        "per_class": {
+          "negative": {
+            "precision": 0.8628,
+            "recall": 0.6487,
+            "f1": 0.7406,
+            "support": 9160
+          },
+          "neutral": {
+            "precision": 0.1921,
+            "recall": 0.5263,
+            "f1": 0.2815,
+            "support": 1729
+          },
+          "positive": {
+            "precision": 0.837,
+            "recall": 0.7658,
+            "f1": 0.7998,
+            "support": 8634
+          }
+        },
+        "macro_f1_reported": true
+      },
+      "en/places reviews": {
+        "n": 38965,
+        "support": {
+          "negative": 14988,
+          "neutral": 13982,
+          "positive": 9995
+        },
+        "accuracy": 0.5614,
+        "confusion_matrix": {
+          "labels_true": [
+            "negative",
+            "neutral",
+            "positive"
+          ],
+          "labels_pred": [
+            "negative",
+            "neutral",
+            "positive"
+          ],
+          "rows_true_cols_pred": [
+            [
+              6366,
+              8183,
+              439
+            ],
+            [
+              869,
+              9690,
+              3423
+            ],
+            [
+              452,
+              3725,
+              5818
+            ]
+          ]
+        },
+        "macro_f1": 0.5659,
+        "per_class": {
+          "negative": {
+            "precision": 0.8282,
+            "recall": 0.4247,
+            "f1": 0.5615,
+            "support": 14988
+          },
+          "neutral": {
+            "precision": 0.4487,
+            "recall": 0.693,
+            "f1": 0.5447,
+            "support": 13982
+          },
+          "positive": {
+            "precision": 0.601,
+            "recall": 0.5821,
+            "f1": 0.5914,
+            "support": 9995
+          }
+        },
+        "macro_f1_reported": true
+      },
+      "en/restaurant reviews": {
+        "n": 10700,
+        "support": {
+          "negative": 3044,
+          "neutral": 3691,
+          "positive": 3965
+        },
+        "accuracy": 0.6835,
+        "confusion_matrix": {
+          "labels_true": [
+            "negative",
+            "neutral",
+            "positive"
+          ],
+          "labels_pred": [
+            "negative",
+            "neutral",
+            "positive"
+          ],
+          "rows_true_cols_pred": [
+            [
+              2173,
+              800,
+              71
+            ],
+            [
+              635,
+              2612,
+              444
+            ],
+            [
+              53,
+              1384,
+              2528
+            ]
+          ]
+        },
+        "macro_f1": 0.691,
+        "per_class": {
+          "negative": {
+            "precision": 0.7595,
+            "recall": 0.7139,
+            "f1": 0.736,
+            "support": 3044
+          },
+          "neutral": {
+            "precision": 0.5446,
+            "recall": 0.7077,
+            "f1": 0.6155,
+            "support": 3691
+          },
+          "positive": {
+            "precision": 0.8308,
+            "recall": 0.6376,
+            "f1": 0.7215,
+            "support": 3965
+          }
+        },
+        "macro_f1_reported": true
+      },
+      "en/tweets": {
+        "n": 1890,
+        "support": {
+          "negative": 322,
+          "neutral": 812,
+          "positive": 756
+        },
+        "accuracy": 0.6365,
+        "confusion_matrix": {
+          "labels_true": [
+            "negative",
+            "neutral",
+            "positive"
+          ],
+          "labels_pred": [
+            "negative",
+            "neutral",
+            "positive"
+          ],
+          "rows_true_cols_pred": [
+            [
+              223,
+              79,
+              20
+            ],
+            [
+              156,
+              568,
+              88
+            ],
+            [
+              55,
+              289,
+              412
+            ]
+          ]
+        },
+        "macro_f1": 0.6285,
+        "per_class": {
+          "negative": {
+            "precision": 0.5138,
+            "recall": 0.6925,
+            "f1": 0.5899,
+            "support": 322
+          },
+          "neutral": {
+            "precision": 0.6068,
+            "recall": 0.6995,
+            "f1": 0.6499,
+            "support": 812
+          },
+          "positive": {
+            "precision": 0.7923,
+            "recall": 0.545,
+            "f1": 0.6458,
+            "support": 756
+          }
+        },
+        "macro_f1_reported": true
+      }
+    },
+    "ece_3class_calibrated": 0.0463
+  },
+  "test": {
+    "rows": 151019,
+    "overall_3class": {
+      "n": 141724,
+      "accuracy": 0.6769,
+      "macro_precision": 0.6825,
+      "macro_recall": 0.675,
+      "macro_f1": 0.6735,
+      "per_class": {
+        "negative": {
+          "precision": 0.7862,
+          "recall": 0.6652,
+          "f1": 0.7207,
+          "support": 54575
+        },
+        "neutral": {
+          "precision": 0.4934,
+          "recall": 0.6439,
+          "f1": 0.5587,
+          "support": 38367
+        },
+        "positive": {
+          "precision": 0.768,
+          "recall": 0.7159,
+          "f1": 0.741,
+          "support": 48782
+        }
+      },
+      "confusion_matrix": {
+        "labels_true": [
+          "negative",
+          "neutral",
+          "positive"
+        ],
+        "labels_pred": [
+          "negative",
+          "neutral",
+          "positive"
+        ],
+        "rows_true_cols_pred": [
+          [
+            36306,
+            15015,
+            3254
+          ],
+          [
+            6364,
+            24705,
+            7298
+          ],
+          [
+            3507,
+            10353,
+            34922
+          ]
+        ]
+      }
+    },
+    "by_language_3class": {
+      "ar": {
+        "n": 21381,
+        "accuracy": 0.6747,
+        "macro_precision": 0.6759,
+        "macro_recall": 0.6847,
+        "macro_f1": 0.6776,
+        "per_class": {
+          "negative": {
+            "precision": 0.6246,
+            "recall": 0.7438,
+            "f1": 0.679,
+            "support": 6080
+          },
+          "neutral": {
+            "precision": 0.6858,
+            "recall": 0.5992,
+            "f1": 0.6396,
+            "support": 8741
+          },
+          "positive": {
+            "precision": 0.7174,
+            "recall": 0.7111,
+            "f1": 0.7142,
+            "support": 6560
+          }
+        },
+        "confusion_matrix": {
+          "labels_true": [
+            "negative",
+            "neutral",
+            "positive"
+          ],
+          "labels_pred": [
+            "negative",
+            "neutral",
+            "positive"
+          ],
+          "rows_true_cols_pred": [
+            [
+              4522,
+              1201,
+              357
+            ],
+            [
+              2022,
+              5238,
+              1481
+            ],
+            [
+              696,
+              1199,
+              4665
+            ]
+          ]
+        }
+      },
+      "en": {
+        "n": 120343,
+        "accuracy": 0.6773,
+        "macro_precision": 0.6838,
+        "macro_recall": 0.6764,
+        "macro_f1": 0.6709,
+        "per_class": {
+          "negative": {
+            "precision": 0.8163,
+            "recall": 0.6554,
+            "f1": 0.7271,
+            "support": 48495
+          },
+          "neutral": {
+            "precision": 0.4587,
+            "recall": 0.6571,
+            "f1": 0.5403,
+            "support": 29626
+          },
+          "positive": {
+            "precision": 0.7764,
+            "recall": 0.7166,
+            "f1": 0.7453,
+            "support": 42222
+          }
+        },
+        "confusion_matrix": {
+          "labels_true": [
+            "negative",
+            "neutral",
+            "positive"
+          ],
+          "labels_pred": [
+            "negative",
+            "neutral",
+            "positive"
+          ],
+          "rows_true_cols_pred": [
+            [
+              31784,
+              13814,
+              2897
+            ],
+            [
+              4342,
+              19467,
+              5817
+            ],
+            [
+              2811,
+              9154,
+              30257
+            ]
+          ]
+        }
+      }
+    },
+    "by_dataset_language": {
+      "hard/ar": {
+        "n": 9295,
+        "accuracy": 0.9374,
+        "macro_precision": 0.9397,
+        "macro_recall": 0.9376,
+        "macro_f1": 0.9374,
+        "per_class": {
+          "negative": {
+            "precision": 0.9714,
+            "recall": 0.9024,
+            "f1": 0.9356,
+            "support": 4671
+          },
+          "positive": {
+            "precision": 0.908,
+            "recall": 0.9728,
+            "f1": 0.9392,
+            "support": 4624
+          }
+        },
+        "confusion_matrix": {
+          "labels_true": [
+            "negative",
+            "positive"
+          ],
+          "labels_pred": [
+            "negative",
+            "neutral",
+            "positive"
+          ],
+          "rows_true_cols_pred": [
+            [
+              4215,
+              0,
+              456
+            ],
+            [
+              124,
+              2,
+              4498
+            ]
+          ]
+        },
+        "neutral_predicted_share": 0.0002,
+        "note": "binary dataset (no neutral labels exist): scored on negative/positive only; a 'neutral' prediction counts as an error"
+      },
+      "mls/ar": {
+        "n": 20526,
+        "accuracy": 0.6798,
+        "macro_precision": 0.6812,
+        "macro_recall": 0.691,
+        "macro_f1": 0.6828,
+        "per_class": {
+          "negative": {
+            "precision": 0.6245,
+            "recall": 0.7567,
+            "f1": 0.6843,
+            "support": 5791
+          },
+          "neutral": {
+            "precision": 0.6967,
+            "recall": 0.5998,
+            "f1": 0.6446,
+            "support": 8453
+          },
+          "positive": {
+            "precision": 0.7224,
+            "recall": 0.7167,
+            "f1": 0.7195,
+            "support": 6282
+          }
+        },
+        "confusion_matrix": {
+          "labels_true": [
+            "negative",
+            "neutral",
+            "positive"
+          ],
+          "labels_pred": [
+            "negative",
+            "neutral",
+            "positive"
+          ],
+          "rows_true_cols_pred": [
+            [
+              4382,
+              1096,
+              313
+            ],
+            [
+              1966,
+              5070,
+              1417
+            ],
+            [
+              669,
+              1111,
+              4502
+            ]
+          ]
+        }
+      },
+      "mls/en": {
+        "n": 108093,
+        "accuracy": 0.6827,
+        "macro_precision": 0.6916,
+        "macro_recall": 0.6863,
+        "macro_f1": 0.6732,
+        "per_class": {
+          "negative": {
+            "precision": 0.844,
+            "recall": 0.6443,
+            "f1": 0.7307,
+            "support": 44532
+          },
+          "neutral": {
+            "precision": 0.4314,
+            "recall": 0.6982,
+            "f1": 0.5332,
+            "support": 23706
+          },
+          "positive": {
+            "precision": 0.7993,
+            "recall": 0.7166,
+            "f1": 0.7557,
+            "support": 39855
+          }
+        },
+        "confusion_matrix": {
+          "labels_true": [
+            "negative",
+            "neutral",
+            "positive"
+          ],
+          "labels_pred": [
+            "negative",
+            "neutral",
+            "positive"
+          ],
+          "rows_true_cols_pred": [
+            [
+              28690,
+              13178,
+              2664
+            ],
+            [
+              2648,
+              16551,
+              4507
+            ],
+            [
+              2655,
+              8641,
+              28559
+            ]
+          ]
+        }
+      },
+      "semeval2017/ar": {
+        "n": 855,
+        "accuracy": 0.5509,
+        "macro_precision": 0.5649,
+        "macro_recall": 0.5514,
+        "macro_f1": 0.5528,
+        "per_class": {
+          "negative": {
+            "precision": 0.6278,
+            "recall": 0.4844,
+            "f1": 0.5469,
+            "support": 289
+          },
+          "neutral": {
+            "precision": 0.4654,
+            "recall": 0.5833,
+            "f1": 0.5177,
+            "support": 288
+          },
+          "positive": {
+            "precision": 0.6015,
+            "recall": 0.5863,
+            "f1": 0.5938,
+            "support": 278
+          }
+        },
+        "confusion_matrix": {
+          "labels_true": [
+            "negative",
+            "neutral",
+            "positive"
+          ],
+          "labels_pred": [
+            "negative",
+            "neutral",
+            "positive"
+          ],
+          "rows_true_cols_pred": [
+            [
+              140,
+              105,
+              44
+            ],
+            [
+              56,
+              168,
+              64
+            ],
+            [
+              27,
+              88,
+              163
+            ]
+          ]
+        }
+      },
+      "semeval2017/en": {
+        "n": 12250,
+        "accuracy": 0.6292,
+        "macro_precision": 0.6224,
+        "macro_recall": 0.6636,
+        "macro_f1": 0.6281,
+        "per_class": {
+          "negative": {
+            "precision": 0.6258,
+            "recall": 0.7807,
+            "f1": 0.6947,
+            "support": 3963
+          },
+          "neutral": {
+            "precision": 0.7173,
+            "recall": 0.4926,
+            "f1": 0.5841,
+            "support": 5920
+          },
+          "positive": {
+            "precision": 0.5239,
+            "recall": 0.7174,
+            "f1": 0.6056,
+            "support": 2367
+          }
+        },
+        "confusion_matrix": {
+          "labels_true": [
+            "negative",
+            "neutral",
+            "positive"
+          ],
+          "labels_pred": [
+            "negative",
+            "neutral",
+            "positive"
+          ],
+          "rows_true_cols_pred": [
+            [
+              3094,
+              636,
+              233
+            ],
+            [
+              1694,
+              2916,
+              1310
+            ],
+            [
+              156,
+              513,
+              1698
+            ]
+          ]
+        }
+      }
+    },
+    "by_language_domain": {
+      "ar/company reviews": {
+        "n": 3212,
+        "support": {
+          "negative": 1256,
+          "neutral": 167,
+          "positive": 1789
+        },
+        "accuracy": 0.7593,
+        "confusion_matrix": {
+          "labels_true": [
+            "negative",
+            "neutral",
+            "positive"
+          ],
+          "labels_pred": [
+            "negative",
+            "neutral",
+            "positive"
+          ],
+          "rows_true_cols_pred": [
+            [
+              1083,
+              109,
+              64
+            ],
+            [
+              89,
+              47,
+              31
+            ],
+            [
+              302,
+              178,
+              1309
+            ]
+          ]
+        },
+        "macro_f1": 0.6003,
+        "per_class": {
+          "negative": {
+            "precision": 0.7347,
+            "recall": 0.8623,
+            "f1": 0.7934,
+            "support": 1256
+          },
+          "neutral": {
+            "precision": 0.1407,
+            "recall": 0.2814,
+            "f1": 0.1876,
+            "support": 167
+          },
+          "positive": {
+            "precision": 0.9323,
+            "recall": 0.7317,
+            "f1": 0.8199,
+            "support": 1789
+          }
+        },
+        "macro_f1_reported": true
+      },
+      "ar/reviews (hotels, books, movies, products and a few airlines)": {
+        "n": 9955,
+        "support": {
+          "negative": 3313,
+          "neutral": 3321,
+          "positive": 3321
+        },
+        "accuracy": 0.66,
+        "confusion_matrix": {
+          "labels_true": [
+            "negative",
+            "neutral",
+            "positive"
+          ],
+          "labels_pred": [
+            "negative",
+            "neutral",
+            "positive"
+          ],
+          "rows_true_cols_pred": [
+            [
+              2359,
+              777,
+              177
+            ],
+            [
+              697,
+              1978,
+              646
+            ],
+            [
+              261,
+              827,
+              2233
+            ]
+          ]
+        },
+        "macro_f1": 0.6617,
+        "per_class": {
+          "negative": {
+            "precision": 0.7112,
+            "recall": 0.712,
+            "f1": 0.7116,
+            "support": 3313
+          },
+          "neutral": {
+            "precision": 0.5522,
+            "recall": 0.5956,
+            "f1": 0.5731,
+            "support": 3321
+          },
+          "positive": {
+            "precision": 0.7307,
+            "recall": 0.6724,
+            "f1": 0.7003,
+            "support": 3321
+          }
+        },
+        "macro_f1_reported": true
+      },
+      "ar/tweets": {
+        "n": 8214,
+        "support": {
+          "negative": 1511,
+          "neutral": 5253,
+          "positive": 1450
+        },
+        "accuracy": 0.6594,
+        "confusion_matrix": {
+          "labels_true": [
+            "negative",
+            "neutral",
+            "positive"
+          ],
+          "labels_pred": [
+            "negative",
+            "neutral",
+            "positive"
+          ],
+          "rows_true_cols_pred": [
+            [
+              1080,
+              315,
+              116
+            ],
+            [
+              1236,
+              3213,
+              804
+            ],
+            [
+              133,
+              194,
+              1123
+            ]
+          ]
+        },
+        "macro_f1": 0.6348,
+        "per_class": {
+          "negative": {
+            "precision": 0.441,
+            "recall": 0.7148,
+            "f1": 0.5455,
+            "support": 1511
+          },
+          "neutral": {
+            "precision": 0.8632,
+            "recall": 0.6117,
+            "f1": 0.716,
+            "support": 5253
+          },
+          "positive": {
+            "precision": 0.5497,
+            "recall": 0.7745,
+            "f1": 0.643,
+            "support": 1450
+          }
+        },
+        "macro_f1_reported": true
+      },
+      "en/GPT reviews": {
+        "n": 2622,
+        "support": {
+          "negative": 1702,
+          "neutral": 0,
+          "positive": 920
+        },
+        "accuracy": 0.8539,
+        "confusion_matrix": {
+          "labels_true": [
+            "negative",
+            "neutral",
+            "positive"
+          ],
+          "labels_pred": [
+            "negative",
+            "neutral",
+            "positive"
+          ],
+          "rows_true_cols_pred": [
+            [
+              1398,
+              21,
+              283
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              63,
+              16,
+              841
+            ]
+          ]
+        },
+        "macro_f1": null,
+        "macro_f1_reported": false,
+        "per_class": {
+          "negative": {
+            "precision": 0.9569,
+            "recall": 0.8214,
+            "f1": 0.884,
+            "support": 1702
+          },
+          "positive": {
+            "precision": 0.7482,
+            "recall": 0.9141,
+            "f1": 0.8229,
+            "support": 920
+          }
+        },
+        "limitation": "macro-F1 not reported: class(es) ['neutral'] have < 100 test rows; precision for a class can be lowered by predictions of classes absent here"
+      },
+      "en/airlines reviews": {
+        "n": 2893,
+        "support": {
+          "negative": 1683,
+          "neutral": 0,
+          "positive": 1210
+        },
+        "accuracy": 0.8721,
+        "confusion_matrix": {
+          "labels_true": [
+            "negative",
+            "neutral",
+            "positive"
+          ],
+          "labels_pred": [
+            "negative",
+            "neutral",
+            "positive"
+          ],
+          "rows_true_cols_pred": [
+            [
+              1400,
+              5,
+              278
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              75,
+              12,
+              1123
+            ]
+          ]
+        },
+        "macro_f1": null,
+        "macro_f1_reported": false,
+        "per_class": {
+          "negative": {
+            "precision": 0.9492,
+            "recall": 0.8318,
+            "f1": 0.8866,
+            "support": 1683
+          },
+          "positive": {
+            "precision": 0.8016,
+            "recall": 0.9281,
+            "f1": 0.8602,
+            "support": 1210
+          }
+        },
+        "limitation": "macro-F1 not reported: class(es) ['neutral'] have < 100 test rows; precision for a class can be lowered by predictions of classes absent here"
+      },
+      "en/amazon reviews": {
+        "n": 12538,
+        "support": {
+          "negative": 4246,
+          "neutral": 4170,
+          "positive": 4122
+        },
+        "accuracy": 0.6421,
+        "confusion_matrix": {
+          "labels_true": [
+            "negative",
+            "neutral",
+            "positive"
+          ],
+          "labels_pred": [
+            "negative",
+            "neutral",
+            "positive"
+          ],
+          "rows_true_cols_pred": [
+            [
+              2425,
+              1767,
+              54
+            ],
+            [
+              723,
+              3225,
+              222
+            ],
+            [
+              69,
+              1652,
+              2401
+            ]
+          ]
+        },
+        "macro_f1": 0.6509,
+        "per_class": {
+          "negative": {
+            "precision": 0.7538,
+            "recall": 0.5711,
+            "f1": 0.6499,
+            "support": 4246
+          },
+          "neutral": {
+            "precision": 0.4854,
+            "recall": 0.7734,
+            "f1": 0.5964,
+            "support": 4170
+          },
+          "positive": {
+            "precision": 0.8969,
+            "recall": 0.5825,
+            "f1": 0.7063,
+            "support": 4122
+          }
+        },
+        "macro_f1_reported": true
+      },
+      "en/app reviews": {
+        "n": 14200,
+        "support": {
+          "negative": 7089,
+          "neutral": 0,
+          "positive": 7111
+        },
+        "accuracy": 0.8586,
+        "confusion_matrix": {
+          "labels_true": [
+            "negative",
+            "neutral",
+            "positive"
+          ],
+          "labels_pred": [
+            "negative",
+            "neutral",
+            "positive"
+          ],
+          "rows_true_cols_pred": [
+            [
+              6509,
+              46,
+              534
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              1294,
+              134,
+              5683
+            ]
+          ]
+        },
+        "macro_f1": null,
+        "macro_f1_reported": false,
+        "per_class": {
+          "negative": {
+            "precision": 0.8342,
+            "recall": 0.9182,
+            "f1": 0.8742,
+            "support": 7089
+          },
+          "positive": {
+            "precision": 0.9141,
+            "recall": 0.7992,
+            "f1": 0.8528,
+            "support": 7111
+          }
+        },
+        "limitation": "macro-F1 not reported: class(es) ['neutral'] have < 100 test rows; precision for a class can be lowered by predictions of classes absent here"
+      },
+      "en/banking reviews": {
+        "n": 500,
+        "support": {
+          "negative": 484,
+          "neutral": 0,
+          "positive": 16
+        },
+        "accuracy": 0.96,
+        "confusion_matrix": {
+          "labels_true": [
+            "negative",
+            "neutral",
+            "positive"
+          ],
+          "labels_pred": [
+            "negative",
+            "neutral",
+            "positive"
+          ],
+          "rows_true_cols_pred": [
+            [
+              477,
+              3,
+              4
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              13,
+              0,
+              3
+            ]
+          ]
+        },
+        "macro_f1": null,
+        "macro_f1_reported": false,
+        "per_class": {
+          "negative": {
+            "precision": 0.9735,
+            "recall": 0.9855,
+            "f1": 0.9795,
+            "support": 484
+          },
+          "positive": {
+            "precision": 0.4286,
+            "recall": 0.1875,
+            "f1": 0.2609,
+            "support": 16
+          }
+        },
+        "limitation": "macro-F1 not reported: class(es) ['neutral', 'positive'] have < 100 test rows; precision for a class can be lowered by predictions of classes absent here",
+        "limitation_skew": "97% negative in train/test; no domain-level performance claim is made"
+      },
+      "en/company reviews": {
+        "n": 5829,
+        "support": {
+          "negative": 2029,
+          "neutral": 0,
+          "positive": 3800
+        },
+        "accuracy": 0.9506,
+        "confusion_matrix": {
+          "labels_true": [
+            "negative",
+            "neutral",
+            "positive"
+          ],
+          "labels_pred": [
+            "negative",
+            "neutral",
+            "positive"
+          ],
+          "rows_true_cols_pred": [
+            [
+              1992,
+              20,
+              17
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              167,
+              84,
+              3549
+            ]
+          ]
+        },
+        "macro_f1": null,
+        "macro_f1_reported": false,
+        "per_class": {
+          "negative": {
+            "precision": 0.9226,
+            "recall": 0.9818,
+            "f1": 0.9513,
+            "support": 2029
+          },
+          "positive": {
+            "precision": 0.9952,
+            "recall": 0.9339,
+            "f1": 0.9636,
+            "support": 3800
+          }
+        },
+        "limitation": "macro-F1 not reported: class(es) ['neutral'] have < 100 test rows; precision for a class can be lowered by predictions of classes absent here"
+      },
+      "en/hotel reviews": {
+        "n": 19604,
+        "support": {
+          "negative": 9180,
+          "neutral": 1790,
+          "positive": 8634
+        },
+        "accuracy": 0.6868,
+        "confusion_matrix": {
+          "labels_true": [
+            "negative",
+            "neutral",
+            "positive"
+          ],
+          "labels_pred": [
+            "negative",
+            "neutral",
+            "positive"
+          ],
+          "rows_true_cols_pred": [
+            [
+              5897,
+              2338,
+              945
+            ],
+            [
+              453,
+              975,
+              362
+            ],
+            [
+              493,
+              1548,
+              6593
+            ]
+          ]
+        },
+        "macro_f1": 0.6089,
+        "per_class": {
+          "negative": {
+            "precision": 0.8618,
+            "recall": 0.6424,
+            "f1": 0.7361,
+            "support": 9180
+          },
+          "neutral": {
+            "precision": 0.2006,
+            "recall": 0.5447,
+            "f1": 0.2932,
+            "support": 1790
+          },
+          "positive": {
+            "precision": 0.8346,
+            "recall": 0.7636,
+            "f1": 0.7975,
+            "support": 8634
+          }
+        },
+        "macro_f1_reported": true
+      },
+      "en/places reviews": {
+        "n": 38977,
+        "support": {
+          "negative": 14994,
+          "neutral": 13989,
+          "positive": 9994
+        },
+        "accuracy": 0.5584,
+        "confusion_matrix": {
+          "labels_true": [
+            "negative",
+            "neutral",
+            "positive"
+          ],
+          "labels_pred": [
+            "negative",
+            "neutral",
+            "positive"
+          ],
+          "rows_true_cols_pred": [
+            [
+              6366,
+              8150,
+              478
+            ],
+            [
+              840,
+              9664,
+              3485
+            ],
+            [
+              430,
+              3830,
+              5734
+            ]
+          ]
+        },
+        "macro_f1": 0.5625,
+        "per_class": {
+          "negative": {
+            "precision": 0.8337,
+            "recall": 0.4246,
+            "f1": 0.5626,
+            "support": 14994
+          },
+          "neutral": {
+            "precision": 0.4465,
+            "recall": 0.6908,
+            "f1": 0.5424,
+            "support": 13989
+          },
+          "positive": {
+            "precision": 0.5913,
+            "recall": 0.5737,
+            "f1": 0.5824,
+            "support": 9994
+          }
+        },
+        "macro_f1_reported": true
+      },
+      "en/restaurant reviews": {
+        "n": 10717,
+        "support": {
+          "negative": 3047,
+          "neutral": 3691,
+          "positive": 3979
+        },
+        "accuracy": 0.6918,
+        "confusion_matrix": {
+          "labels_true": [
+            "negative",
+            "neutral",
+            "positive"
+          ],
+          "labels_pred": [
+            "negative",
+            "neutral",
+            "positive"
+          ],
+          "rows_true_cols_pred": [
+            [
+              2170,
+              808,
+              69
+            ],
+            [
+              616,
+              2649,
+              426
+            ],
+            [
+              46,
+              1338,
+              2595
+            ]
+          ]
+        },
+        "macro_f1": 0.6989,
+        "per_class": {
+          "negative": {
+            "precision": 0.7662,
+            "recall": 0.7122,
+            "f1": 0.7382,
+            "support": 3047
+          },
+          "neutral": {
+            "precision": 0.5525,
+            "recall": 0.7177,
+            "f1": 0.6243,
+            "support": 3691
+          },
+          "positive": {
+            "precision": 0.8398,
+            "recall": 0.6522,
+            "f1": 0.7342,
+            "support": 3979
+          }
+        },
+        "macro_f1_reported": true
+      },
+      "en/tweets": {
+        "n": 12463,
+        "support": {
+          "negative": 4041,
+          "neutral": 5986,
+          "positive": 2436
+        },
+        "accuracy": 0.629,
+        "confusion_matrix": {
+          "labels_true": [
+            "negative",
+            "neutral",
+            "positive"
+          ],
+          "labels_pred": [
+            "negative",
+            "neutral",
+            "positive"
+          ],
+          "rows_true_cols_pred": [
+            [
+              3150,
+              656,
+              235
+            ],
+            [
+              1710,
+              2954,
+              1322
+            ],
+            [
+              161,
+              540,
+              1735
+            ]
+          ]
+        },
+        "macro_f1": 0.628,
+        "per_class": {
+          "negative": {
+            "precision": 0.6274,
+            "recall": 0.7795,
+            "f1": 0.6952,
+            "support": 4041
+          },
+          "neutral": {
+            "precision": 0.7118,
+            "recall": 0.4935,
+            "f1": 0.5829,
+            "support": 5986
+          },
+          "positive": {
+            "precision": 0.527,
+            "recall": 0.7122,
+            "f1": 0.6058,
+            "support": 2436
+          }
+        },
+        "macro_f1_reported": true
+      }
+    },
+    "ece_3class_calibrated": 0.0461
+  },
+  "min_class_support_for_domain_macro_f1": 100,
+  "data_fingerprints_sha256": {
+    "training_subset": "d38d54571f5c433cdb2811bfe0e4c57ef0840085f629eae5053c991d5a0838c7",
+    "validation": "321e864c5ba5d2e205938bc67693a547defce3fe83ad3f3d505251ba3bada968",
+    "test": "7bd3a8333772a9010720a884ec06bb12ce63aea4673a0db1ae2efa9ed1d32752",
+    "selection_holdout": "fde4523f7f02e99912f985dcfc38f6bdb4f61fc383baf03d85c72949d6277291"
+  },
+  "data_checks": {
+    "training_rows_all_from_train_split": true,
+    "training_rows_in_validation_or_test": 0,
+    "hard_neutral_rows": 0,
+    "selection_rows_in_training": 0,
+    "selection_rows_in_validation_or_test": 0
+  },
+  "test_note": "Validation and test rows were never used for training, balancing, selection, early stopping, calibration or thresholds. HARD is scored as binary only."
+}
